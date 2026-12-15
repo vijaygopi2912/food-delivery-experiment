@@ -1,0 +1,4 @@
+measure,customers,share,low,high
+Ever ordered again (unfair: newer customers had less time),5200,0.5292,0.5156,0.5428
+Ordered again within 30 days,4352,0.4759,0.4611,0.4907
+Became a regular,3057,0.2915,0.2756,0.3078

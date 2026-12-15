@@ -1,0 +1,42 @@
+version: 2
+models:
+  - name: dim_vendors
+    description: One row per restaurant.
+    columns:
+      - {name: vendor_id, data_tests: [unique, not_null]}
+  - name: fct_orders
+    description: One row per order in the history, 1 January to 30 June 2025.
+    columns:
+      - {name: order_id, data_tests: [unique, not_null]}
+      - name: customer_id
+        data_tests: [{relationships: {arguments: {to: ref('dim_customers'), field: customer_id}}}]
+      - name: vendor_id
+        data_tests: [{relationships: {arguments: {to: ref('dim_vendors'), field: vendor_id}}}]
+      - name: is_late
+        description: Delivered more than 10 minutes after the promised time.
+  - name: dim_customers
+    description: One row per customer, with first-order details and repeat-order metrics.
+    columns:
+      - {name: customer_id, data_tests: [unique, not_null]}
+      - name: days_observed
+        description: Days from the first order to the end of the history.
+      - name: repeated_within_30_days
+        description: >
+          Repeat rate. True if a second order was delivered within 30 days of the first.
+          Empty for customers observed for fewer than 30 days.
+      - name: became_regular
+        description: >
+          Regular. True if at least 3 orders were delivered from day 15 to day 74 after the first order.
+          Empty for customers observed for fewer than 74 days.
+          The first two weeks are left out, so they can be used as an early signal.
+  - name: fct_experiment_customers
+    description: One row per customer in the simulated experiment, including those who ordered nothing.
+    columns:
+      - {name: customer_id, data_tests: [unique, not_null]}
+      - {name: experiment_group, data_tests: [not_null]}
+      - name: orders
+        description: Delivered orders during the 28 days. The main metric is the average of this column.
+        data_tests: [not_null]
+      - name: profit_aed
+        description: Margin on baskets plus fees paid, minus courier cost. The profit guardrail is the average of this column.
+        data_tests: [not_null]

@@ -16,15 +16,23 @@
 | One page for a manager | [Business summary](docs/business-summary.md) |
 | The plan fixed before the results | [Experiment plan](docs/experiment-plan.md) |
 | The break-even calculator | [Excel workbook](outputs/break_even_what_if.xlsx) |
-| How to rebuild the dashboard | [Power BI guide](powerbi/dashboard-guide.md) |
+| How to use the dashboard | [Power BI guide](powerbi/dashboard-guide.md) |
 
 ## Dashboard
 
-Two pages in Power BI: [powerbi/food-delivery.pbix](powerbi/food-delivery.pbix). All data is simulated.
+Three pages in Power BI: [powerbi/food-delivery.pbix](powerbi/food-delivery.pbix). All data is simulated. How to use it: [dashboard guide](powerbi/dashboard-guide.md).
 
-![Dashboard page 1: what brings customers back](docs/images/powerbi_page1.png)
+**Coming back.** What do customers who return have in common? Filter by zone, first cuisine and first order offer.
 
-![Dashboard page 2: does free delivery pay](docs/images/powerbi_page2.png)
+![Coming back page](docs/images/powerbi_page1.png)
+
+**The test.** Did free delivery earn more? Filter by zone and customer type. The verdict follows your choice.
+
+![The test page](docs/images/powerbi_page2.png)
+
+**Calculator.** When would cheaper delivery pay? Pick the courier cost, the food margin and the delivery fee.
+
+![Calculator page](docs/images/powerbi_page3.png)
 
 ## Method
 

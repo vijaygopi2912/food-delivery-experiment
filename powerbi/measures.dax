@@ -49,3 +49,103 @@ VAR FreeOrder =
         mart_experiment_customers[experiment_group] = "Free delivery"
     )
 RETURN DIVIDE ( PaidOrder, FreeOrder ) - 1
+
+// ---------- dashboard text and tools ----------
+
+Repeat Headline =
+"About " & FORMAT ( [Repeat Rate 30 Days] * 100, "0" ) & " in 100 new customers order again within 30 days"
+
+First Order Late Share =
+DIVIDE ( CALCULATE ( [New Customers], mart_new_customers[first_delivery] = "Late" ), [New Customers] )
+
+Late Gap Text =
+VAR Late = CALCULATE ( [Repeat Rate 30 Days], mart_new_customers[first_delivery] = "Late" )
+VAR OnTime = CALCULATE ( [Repeat Rate 30 Days], mart_new_customers[first_delivery] = "On time" )
+RETURN FORMAT ( ( Late - OnTime ) * 100, "+0.0;-0.0" ) & " points when late"
+
+Watched Text = FORMAT ( [Customers Watched 30 Days], "#,0" ) & " watched for 30 days"
+
+Regular Text = "3 or more orders from day 15 to 74"
+
+Group Share Text =
+FORMAT ( DIVIDE ( [New Customers], CALCULATE ( [New Customers], REMOVEFILTERS ( mart_new_customers ) ) ), "0%" ) & " of all new customers"
+
+// Page 2: works for the zones and customer ages chosen
+Decision =
+IF ( [Profit Change per Customer] < 0, "STOP", "KEEP TESTING" )
+
+Decision Reason =
+"Orders " & FORMAT ( [Orders Change %], "+0.0%;-0.0%" ) & ", but profit per customer "
+    & FORMAT ( [Profit Change per Customer], "+0.00;-0.00" ) & " AED"
+
+Basket Change % =
+DIVIDE (
+    CALCULATE ( [Average Basket], mart_experiment_customers[experiment_group] = "Free delivery" ),
+    CALCULATE ( [Average Basket], mart_experiment_customers[experiment_group] = "Control" )
+) - 1
+
+Customers in Test Text = FORMAT ( [Customers in Test], "#,0" ) & " customers in the test"
+
+// Page 3: break-even calculator.
+// Profit = margin x basket + delivery fee - courier cost. The test used 25%, AED 9 and no fee.
+Chosen Margin = SELECTEDVALUE ( margin_choice[margin], 0.25 )
+
+Chosen Courier Cost = SELECTEDVALUE ( courier_choice[courier_cost], 9 )
+
+Chosen Fee = SELECTEDVALUE ( fee_choice[fee], 0 )
+
+Paid Delivery Profit =
+CALCULATE (
+    DIVIDE (
+        [Chosen Margin] * SUM ( mart_experiment_customers[basket_aed] )
+            + SUM ( mart_experiment_customers[delivery_fees_aed] )
+            - [Chosen Courier Cost] * SUM ( mart_experiment_customers[orders] ),
+        [Customers in Test]
+    ),
+    mart_experiment_customers[experiment_group] = "Control"
+)
+
+Cheap Delivery Profit =
+CALCULATE (
+    DIVIDE (
+        [Chosen Margin] * SUM ( mart_experiment_customers[basket_aed] )
+            + ( [Chosen Fee] - [Chosen Courier Cost] ) * SUM ( mart_experiment_customers[orders] ),
+        [Customers in Test]
+    ),
+    mart_experiment_customers[experiment_group] = "Free delivery"
+)
+
+Profit Gap = [Cheap Delivery Profit] - [Paid Delivery Profit]
+
+Profit Gap per 1,000 = [Profit Gap] * 1000
+
+// Fee at which both groups earn the same, if order numbers stay as they were in the test
+Break-even Fee =
+[Chosen Fee]
+    - DIVIDE (
+        [Profit Gap],
+        CALCULATE ( [Orders per Customer], mart_experiment_customers[experiment_group] = "Free delivery" )
+    )
+
+Break-even Text =
+IF (
+    [Break-even Fee] <= 0,
+    "Free delivery pays with these costs",
+    "Charge at least AED " & FORMAT ( [Break-even Fee], "0.00" ) & " per order to break even"
+)
+
+Calculator Verdict =
+IF ( [Profit Gap] >= 0, "It pays", "It loses money" )
+
+Scenario Profit = IF ( SELECTEDVALUE ( group_choice[group] ) = "Delivery fee AED 6", [Paid Delivery Profit], [Cheap Delivery Profit] )
+
+// The same sum for every box of the cost and margin map
+Map Profit Gap =
+VAR Margin = SELECTEDVALUE ( margin_row[margin] )
+VAR Cost = SELECTEDVALUE ( courier_row[courier_cost] )
+RETURN
+    CALCULATE (
+        [Profit Gap],
+        TREATAS ( { Margin }, margin_choice[margin] ),
+        TREATAS ( { Cost }, courier_choice[courier_cost] )
+    )

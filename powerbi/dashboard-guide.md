@@ -1,68 +1,44 @@
-# Build the Power BI dashboard
+# Lantern Eats: dashboard guide
 
-The finished dashboard is [food-delivery.pbix](food-delivery.pbix). To refresh it on another computer, choose **Transform data > Edit parameters** and set `DataFolder` to your own copy of `outputs`. The steps below rebuild it by hand. Use the check numbers to confirm yours.
+Three pages on repeat orders and a free delivery test. The company and all its orders are simulated.
 
-## 1. Load the data
+## Use it
 
-1. Open Power BI Desktop. Choose **Get data > Text/CSV**.
-2. Load these three files, one at a time, from `outputs/powerbi/`:
-   - `mart_new_customers.csv`
-   - `mart_weekly_orders.csv`
-   - `mart_experiment_customers.csv`
-3. Load `experiment_results.csv` from `outputs/`. It holds the 95% intervals, which Python worked out.
-4. In **Model view**, delete any relationships Power BI added. Each visual uses one table, so none are needed. This also keeps the order history and the experiment apart.
-5. In **Table view**, check that `repeated_within_30_days` and `became_regular` are whole numbers. Keep their blanks: blank means "not watched for long enough".
+1. Download [food-delivery.pbix](food-delivery.pbix) and open it in Power BI Desktop (free, Windows). The data is already inside.
+2. Change pages with the menu at the top right. In Power BI Desktop, hold **Ctrl** while you click a menu or clear button. Option boxes need only a plain click.
+3. Click several options in a box to combine them. Click one again to remove it. **Clear choices** resets the page.
 
-## 2. Add the measures
+## Pages
 
-Open [measures.dax](measures.dax). For each block, choose **Home > New measure** and paste it. Format the rates and `%` measures as percentages, and profit and basket as decimals.
+| Page | Question it answers | What you can click |
+|---|---|---|
+| Coming back | What do customers who return have in common? | Filter by zone, first cuisine and first order offer |
+| The test | Did free delivery earn more? | Filter by zone and customer type. The verdict follows your choice |
+| Calculator | When would cheaper delivery pay? | Pick the courier cost, the food margin and the delivery fee |
 
-| Measure | Should show |
-|---|---:|
-| New Customers | 5,200 |
-| Repeat Rate 30 Days | 47.6% |
-| Customers Watched 30 Days | 4,352 |
-| Regular Rate | 29.1% |
-| Delivered Orders | 19,332 |
-| Late Share | 16.2% |
-| Customers in Test | 3,014 |
-| Orders Change % | 25.6% |
-| Profit Change per Customer | −4.94 |
-| Orders Rise Needed % | 94.0% |
+## Check your numbers
 
-## 3. Page 1: "What brings customers back?"
+With nothing chosen, you should see:
 
-```mermaid
-flowchart TB
-    T["Title:<br/>A quick second order<br/>is the early sign<br/>of a regular"]
-    T --> C["Cards:<br/>New Customers<br/>Repeat Rate 30 Days<br/>Regular Rate<br/>Late Share"]
-    C --> L["Column chart:<br/>Regular Rate<br/>by first_two_weeks"]
-    C --> R["Bar chart:<br/>Repeat Rate 30 Days<br/>by first_delivery"]
-    L --> B["Line chart:<br/>Delivered Orders<br/>by week_start"]
-    R --> S["Column chart:<br/>Repeat Rate 30 Days<br/>by first_order_month"]
-```
+| Number | Should show |
+|---|---|
+| New customers | 5,200 |
+| Back within 30 days | 47.6% |
+| Became regulars | 29.1% |
+| Customers in the test | 3,014 |
+| Change in orders | +25.6% |
+| Change in profit per customer, AED | -4.94 |
+| Break-even delivery fee at cost 9 and margin 25%, AED | 4.07 |
 
-- Add slicers for `zone` and `first_cuisine` from `mart_new_customers`. They change the customer visuals, not the weekly orders line or Late Share.
-- The first and last weeks on the line chart are part weeks, so filter out `week_start` 30 December 2024 and 30 June 2025.
-- June shows no repeat rate. That is correct: those customers have not been watched for 30 days.
-- Add a text box: **Simulated order history. Lantern Eats is an invented company.**
+## Refresh it on another computer
 
-## 4. Page 2: "Does free delivery pay?"
+Choose **Transform data > Edit parameters**, set `DataFolder` to your own copy of `outputs`, then press **Refresh**.
 
-```mermaid
-flowchart TB
-    T["Title:<br/>Orders rose, but profit<br/>per customer fell"]
-    T --> C["Cards:<br/>Orders Change %<br/>Profit Change per Customer<br/>Orders Rise Needed %"]
-    C --> L["Column chart:<br/>Orders per Customer<br/>by experiment_group"]
-    C --> R["Column chart:<br/>Profit per Customer<br/>by experiment_group"]
-    L --> B["Table:<br/>experiment_results<br/>with low and high"]
-    R --> S["Exploratory:<br/>Orders Change %<br/>by zone"]
-```
+## How it is built
 
-- Use the same colour for each group in both charts: blue `#2A78D6` for Control, orange `#EB6834` for Free delivery.
-- Write "Exploratory" in the title of the zone chart.
-- Add a text box: **Simulated experiment. Decision: stop.**
-
-## 5. Finish
-
-Add alt text to each visual (**Format > General > Alt text**), save as `food-delivery.pbix`.
+- Each chart uses one table, so the tables are not linked. This keeps the order history and the test apart.
+- The 95% ranges come from Python (`outputs/experiment_results.csv`), not from Power BI.
+- June has no repeat rate, because those customers were not yet watched for 30 days.
+- The test decision was made on everyone. Zones and customer types are for exploring only.
+- The calculator assumes people order as they did in the test. A higher fee would probably cut some orders.
+- All measures are in [measures.dax](measures.dax). The calculator options are small tables stored inside the dashboard file.

@@ -1,0 +1,16 @@
+measure,value
+Customers in control,1481.0
+Customers in free delivery,1533.0
+Split check p-value,0.3435
+Basket guardrail,failed
+Late delivery guardrail,passed
+Decision,STOP
+profit_per_order_with_fee_aed,14.4957
+profit_per_order_free_aed,7.472
+uplift_seen,0.2559
+uplift_needed,0.94
+largest_discount_that_breaks_even_aed,1.9299
+basket_needed_aed,129.7854
+share_of_orders_at_that_basket,0.0497
+control_orders_per_customer,0.9656
+profit_change_per_100_customers_aed,-493.5579

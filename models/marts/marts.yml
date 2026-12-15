@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: mart_new_customers
+    description: Power BI page 1. One row per new customer. SIMULATED order history.
+    columns:
+      - {name: customer_id, data_tests: [unique, not_null]}
+  - name: mart_weekly_orders
+    description: Power BI page 1. Delivered orders per week and cuisine. SIMULATED order history.
+    columns:
+      - {name: week_start, data_tests: [not_null]}
+  - name: mart_experiment_customers
+    description: Power BI page 2. One row per customer in the SIMULATED experiment.
+    columns:
+      - {name: customer_id, data_tests: [unique, not_null]}

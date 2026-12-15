@@ -1,0 +1,27 @@
+name: dbt build and tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - name: Simulate the data again from the fixed seeds
+        run: |
+          python src/simulate_orders.py
+          python src/simulate_experiment.py
+      - name: Build and test every table
+        run: dbt build
+      - name: Run the analysis
+        run: |
+          python src/plan_experiment.py
+          python src/analyse_repeat.py
+          python src/analyse_experiment.py
+      - name: Check that data and results match the committed files
+        run: git diff --exit-code -- data 'outputs/*.csv'

@@ -1,0 +1,4 @@
+orders_in_first_two_weeks,customers,share,low,high
+1 order,1928,0.14,0.1253,0.1562
+2 orders,596,0.4899,0.45,0.53
+3+ orders,533,0.6173,0.5753,0.6575

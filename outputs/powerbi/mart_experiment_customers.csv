@@ -1,0 +1,3015 @@
+customer_id,experiment_group,zone,customer_age,orders,basket_aed,delivery_fees_aed,late_orders,profit_aed
+C00002,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00004,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00006,Control,Central,Older,1,38.73,6.00,0,6.68
+C00007,Control,Harbour,Older,3,256.55,18.00,1,55.14
+C00008,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00009,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00011,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00012,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00014,Free delivery,Harbour,Older,6,466.64,0.00,1,62.66
+C00015,Control,Central,Older,1,60.38,6.00,0,12.1
+C00016,Free delivery,Central,Older,3,220.67,0.00,1,28.17
+C00017,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00019,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00020,Control,Central,New (30 days or less),3,163.06,18.00,0,31.77
+C00021,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00022,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00023,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00027,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00030,Control,Central,Older,0,0.00,0.00,0,0.0
+C00031,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00034,Free delivery,Outer,New (30 days or less),1,130.34,0.00,0,23.59
+C00035,Control,Central,Older,5,281.19,30.00,0,55.3
+C00036,Free delivery,Central,New (30 days or less),1,51.47,0.00,0,3.87
+C00037,Control,Central,New (30 days or less),5,300.61,30.00,1,60.15
+C00039,Free delivery,Outer,New (30 days or less),2,152.16,0.00,0,20.04
+C00041,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00042,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00043,Control,Harbour,Older,1,70.93,6.00,1,14.73
+C00044,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00046,Free delivery,Outer,Older,1,60.80,0.00,0,6.2
+C00047,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00049,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00053,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00054,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00055,Free delivery,Central,New (30 days or less),1,62.39,0.00,0,6.6
+C00057,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00058,Control,Outer,Older,1,34.31,6.00,0,5.58
+C00060,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00061,Free delivery,Central,New (30 days or less),2,68.02,0.00,0,-1.0
+C00064,Free delivery,Outer,New (30 days or less),3,168.64,0.00,2,15.16
+C00065,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00068,Free delivery,Central,Older,2,69.97,0.00,0,-0.51
+C00069,Free delivery,Central,Older,1,73.06,0.00,0,9.27
+C00071,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00072,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00075,Control,Outer,Older,2,157.77,12.00,2,33.44
+C00078,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00080,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00082,Control,Harbour,Older,2,146.32,12.00,0,30.58
+C00084,Free delivery,Harbour,Older,1,88.29,0.00,0,13.07
+C00085,Free delivery,Harbour,New (30 days or less),2,118.43,0.00,0,11.61
+C00087,Control,Harbour,Older,1,83.41,6.00,0,17.85
+C00089,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00090,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00092,Free delivery,Harbour,New (30 days or less),2,140.96,0.00,1,17.24
+C00094,Free delivery,Harbour,Older,2,136.60,0.00,0,16.15
+C00095,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00097,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00098,Control,Central,New (30 days or less),1,98.61,6.00,0,21.65
+C00102,Control,Central,Older,0,0.00,0.00,0,0.0
+C00103,Free delivery,Harbour,Older,2,181.55,0.00,0,27.39
+C00106,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00109,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00110,Control,Outer,Older,2,120.37,12.00,0,24.09
+C00111,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00114,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00119,Control,Central,New (30 days or less),1,35.73,6.00,0,5.93
+C00122,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00123,Control,Harbour,Older,8,449.75,48.00,3,88.44
+C00124,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00126,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00128,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00129,Control,Harbour,Older,2,137.69,12.00,0,28.42
+C00130,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00131,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00132,Free delivery,Outer,Older,1,60.95,0.00,0,6.24
+C00133,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00134,Free delivery,Central,Older,1,31.57,0.00,0,-1.11
+C00138,Control,Central,Older,0,0.00,0.00,0,0.0
+C00140,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00143,Free delivery,Harbour,New (30 days or less),2,148.85,0.00,0,19.21
+C00145,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00148,Control,Central,New (30 days or less),3,260.77,18.00,0,56.19
+C00150,Control,Central,Older,0,0.00,0.00,0,0.0
+C00152,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00153,Control,Central,Older,1,77.65,6.00,0,16.41
+C00155,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00156,Free delivery,Central,Older,6,424.28,0.00,1,52.07
+C00157,Control,Harbour,Older,4,219.85,24.00,0,42.96
+C00159,Control,Central,Older,1,233.47,6.00,0,55.37
+C00160,Control,Central,New (30 days or less),2,103.78,12.00,1,19.95
+C00162,Free delivery,Central,New (30 days or less),1,85.27,0.00,0,12.32
+C00163,Control,Harbour,New (30 days or less),1,74.12,6.00,0,15.53
+C00164,Free delivery,Outer,Older,1,54.58,0.00,0,4.64
+C00166,Free delivery,Harbour,New (30 days or less),2,119.22,0.00,1,11.81
+C00167,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00170,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00171,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00173,Control,Outer,Older,2,122.86,12.00,0,24.72
+C00175,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00179,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00181,Free delivery,Harbour,Older,2,93.63,0.00,0,5.41
+C00182,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00183,Control,Central,New (30 days or less),5,511.44,30.00,1,112.86
+C00186,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00187,Free delivery,Outer,Older,2,127.05,0.00,1,13.76
+C00188,Free delivery,Central,New (30 days or less),2,67.33,0.00,0,-1.17
+C00189,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00191,Control,Central,Older,2,207.65,12.00,0,45.91
+C00194,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00195,Free delivery,Central,Older,3,220.36,0.00,0,28.09
+C00196,Control,Harbour,Older,2,200.59,12.00,1,44.15
+C00197,Free delivery,Outer,Older,1,34.41,0.00,1,-0.4
+C00198,Free delivery,Outer,Older,1,41.06,0.00,0,1.27
+C00199,Control,Central,Older,4,241.21,24.00,1,48.3
+C00200,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00201,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00203,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00204,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00205,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00206,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00207,Control,Harbour,New (30 days or less),6,363.29,36.00,1,72.82
+C00209,Control,Central,Older,0,0.00,0.00,0,0.0
+C00210,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00211,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00212,Free delivery,Harbour,Older,4,224.49,0.00,0,20.12
+C00214,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00218,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00222,Control,Outer,Older,1,99.82,6.00,0,21.96
+C00223,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00224,Control,Outer,Older,2,127.30,12.00,1,25.83
+C00225,Free delivery,Harbour,Older,5,410.01,0.00,0,57.5
+C00226,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00228,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00229,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00231,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00232,Control,Harbour,Older,2,137.04,12.00,1,28.26
+C00234,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00235,Free delivery,Central,Older,2,91.50,0.00,0,4.88
+C00236,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00237,Control,Harbour,New (30 days or less),1,40.30,6.00,0,7.07
+C00239,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00240,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00242,Control,Central,Older,0,0.00,0.00,0,0.0
+C00243,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00244,Control,Harbour,Older,4,255.21,24.00,1,51.8
+C00246,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00247,Free delivery,Central,New (30 days or less),2,45.37,0.00,0,-6.66
+C00249,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00251,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00252,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00253,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00255,Free delivery,Central,New (30 days or less),1,67.09,0.00,1,7.77
+C00256,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00257,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00259,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00260,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00261,Control,Outer,Older,1,39.92,6.00,1,6.98
+C00262,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00266,Control,Central,Older,5,393.81,30.00,2,83.45
+C00267,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00270,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00272,Control,Outer,New (30 days or less),2,270.61,12.00,1,61.65
+C00274,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00275,Free delivery,Outer,New (30 days or less),1,60.41,0.00,0,6.1
+C00276,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00277,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00281,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00282,Control,Central,New (30 days or less),1,53.84,6.00,1,10.46
+C00283,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00284,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00285,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00287,Control,Central,Older,0,0.00,0.00,0,0.0
+C00288,Control,Central,Older,0,0.00,0.00,0,0.0
+C00289,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00290,Free delivery,Harbour,New (30 days or less),15,928.27,0.00,1,97.07
+C00291,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00292,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00293,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00295,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00296,Free delivery,Outer,Older,1,53.92,0.00,0,4.48
+C00298,Free delivery,Harbour,Older,1,83.75,0.00,0,11.94
+C00301,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00305,Free delivery,Outer,Older,5,402.07,0.00,1,55.52
+C00308,Free delivery,Harbour,Older,2,258.77,0.00,0,46.69
+C00309,Control,Outer,Older,2,158.04,12.00,0,33.51
+C00310,Control,Outer,Older,1,75.88,6.00,1,15.97
+C00311,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00315,Free delivery,Outer,Older,2,140.56,0.00,0,17.14
+C00316,Free delivery,Outer,Older,2,76.41,0.00,2,1.1
+C00317,Control,Outer,Older,3,230.31,18.00,0,48.58
+C00319,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00320,Control,Central,Older,0,0.00,0.00,0,0.0
+C00322,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00325,Control,Outer,Older,2,179.82,12.00,0,38.96
+C00327,Free delivery,Harbour,Older,3,204.60,0.00,2,24.15
+C00328,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00329,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00330,Control,Outer,Older,1,30.24,6.00,0,4.56
+C00331,Control,Central,Older,0,0.00,0.00,0,0.0
+C00332,Control,Central,Older,2,146.92,12.00,0,30.73
+C00333,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00334,Control,Central,Older,0,0.00,0.00,0,0.0
+C00335,Control,Harbour,Older,1,50.34,6.00,0,9.59
+C00336,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00337,Control,Central,Older,4,245.93,24.00,0,49.48
+C00338,Free delivery,Harbour,Older,5,330.77,0.00,1,37.69
+C00339,Control,Central,Older,0,0.00,0.00,0,0.0
+C00340,Free delivery,Harbour,Older,1,75.32,0.00,0,9.83
+C00341,Free delivery,Harbour,New (30 days or less),2,141.62,0.00,0,17.41
+C00343,Free delivery,Central,New (30 days or less),2,131.68,0.00,1,14.92
+C00346,Control,Central,Older,0,0.00,0.00,0,0.0
+C00350,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00351,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00352,Control,Central,Older,0,0.00,0.00,0,0.0
+C00353,Control,Harbour,New (30 days or less),2,115.37,12.00,0,22.84
+C00354,Control,Central,Older,0,0.00,0.00,0,0.0
+C00355,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00356,Control,Central,Older,0,0.00,0.00,0,0.0
+C00357,Control,Outer,New (30 days or less),1,35.47,6.00,0,5.87
+C00360,Free delivery,Central,Older,2,89.68,0.00,0,4.42
+C00362,Control,Central,Older,0,0.00,0.00,0,0.0
+C00365,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00368,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00369,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00373,Control,Outer,New (30 days or less),3,237.33,18.00,1,50.33
+C00374,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00375,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00379,Control,Central,Older,1,49.42,6.00,0,9.36
+C00380,Control,Harbour,Older,4,246.79,24.00,1,49.7
+C00382,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00383,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00384,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00386,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00387,Free delivery,Central,Older,3,168.84,0.00,1,15.21
+C00388,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00393,Control,Central,Older,4,375.90,24.00,1,81.98
+C00394,Control,Central,Older,1,103.31,6.00,0,22.83
+C00395,Free delivery,Outer,New (30 days or less),3,221.64,0.00,1,28.41
+C00396,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00397,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00398,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00403,Control,Central,Older,1,78.16,6.00,0,16.54
+C00406,Control,Harbour,New (30 days or less),2,101.52,12.00,0,19.38
+C00407,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00408,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00409,Free delivery,Harbour,Older,4,216.06,0.00,0,18.02
+C00413,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00415,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00418,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00419,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00420,Control,Harbour,New (30 days or less),2,89.58,12.00,1,16.39
+C00421,Free delivery,Central,New (30 days or less),2,132.56,0.00,0,15.14
+C00423,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00426,Free delivery,Harbour,Older,2,124.42,0.00,0,13.11
+C00429,Control,Harbour,New (30 days or less),3,144.15,18.00,0,27.04
+C00430,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00431,Control,Outer,Older,4,426.85,24.00,1,94.71
+C00433,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00434,Control,Harbour,New (30 days or less),3,321.70,18.00,1,71.43
+C00437,Control,Central,Older,6,389.42,36.00,2,79.36
+C00439,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00440,Control,Central,Older,2,146.14,12.00,0,30.53
+C00441,Free delivery,Harbour,Older,2,99.84,0.00,0,6.96
+C00442,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00444,Control,Central,Older,0,0.00,0.00,0,0.0
+C00450,Free delivery,Central,Older,3,120.94,0.00,0,3.23
+C00453,Free delivery,Harbour,Older,1,63.72,0.00,0,6.93
+C00454,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00455,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00456,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00458,Free delivery,Harbour,Older,6,266.86,0.00,0,12.72
+C00459,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00460,Control,Central,Older,0,0.00,0.00,0,0.0
+C00461,Control,Central,Older,2,107.80,12.00,0,20.95
+C00468,Free delivery,Outer,New (30 days or less),3,204.17,0.00,0,24.04
+C00469,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00470,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00471,Control,Central,Older,0,0.00,0.00,0,0.0
+C00473,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00474,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00475,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00477,Free delivery,Outer,Older,1,37.45,0.00,0,0.36
+C00478,Control,Harbour,New (30 days or less),2,104.99,12.00,1,20.25
+C00479,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00483,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00484,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00486,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00488,Control,Harbour,Older,1,119.20,6.00,0,26.8
+C00489,Control,Harbour,Older,1,71.68,6.00,0,14.92
+C00490,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00491,Control,Harbour,Older,1,66.71,6.00,0,13.68
+C00493,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00494,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00495,Free delivery,Outer,Older,2,130.91,0.00,0,14.73
+C00497,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00498,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00499,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00503,Free delivery,Outer,New (30 days or less),1,54.43,0.00,0,4.61
+C00504,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00505,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00506,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00507,Control,Central,Older,0,0.00,0.00,0,0.0
+C00508,Free delivery,Outer,Older,1,65.19,0.00,0,7.3
+C00509,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00510,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00511,Free delivery,Central,Older,1,95.28,0.00,0,14.82
+C00513,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00514,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00515,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00516,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00518,Free delivery,Harbour,New (30 days or less),2,161.13,0.00,0,22.28
+C00520,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00521,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00522,Control,Central,Older,0,0.00,0.00,0,0.0
+C00524,Control,Harbour,Older,6,427.67,36.00,0,88.92
+C00525,Free delivery,Harbour,New (30 days or less),8,570.05,0.00,2,70.51
+C00526,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00527,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00529,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00531,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00532,Control,Central,New (30 days or less),2,177.07,12.00,0,38.27
+C00537,Control,Harbour,Older,2,128.81,12.00,0,26.2
+C00538,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00541,Free delivery,Central,Older,8,528.51,0.00,0,60.13
+C00542,Free delivery,Harbour,Older,3,375.45,0.00,1,66.86
+C00543,Free delivery,Outer,New (30 days or less),4,287.74,0.00,1,35.94
+C00544,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00547,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00550,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00551,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00553,Control,Central,Older,0,0.00,0.00,0,0.0
+C00554,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00557,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00558,Free delivery,Outer,Older,2,121.91,0.00,0,12.48
+C00560,Control,Harbour,Older,4,365.28,24.00,2,79.32
+C00562,Control,Central,Older,0,0.00,0.00,0,0.0
+C00563,Free delivery,Harbour,New (30 days or less),3,252.73,0.00,1,36.18
+C00564,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00565,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00566,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00567,Control,Central,Older,2,109.39,12.00,0,21.35
+C00568,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00569,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00572,Control,Outer,Older,9,647.87,54.00,1,134.97
+C00573,Free delivery,Central,Older,2,112.25,0.00,0,10.06
+C00574,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00575,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00579,Control,Central,Older,0,0.00,0.00,0,0.0
+C00580,Control,Central,Older,2,177.64,12.00,0,38.41
+C00581,Free delivery,Outer,Older,1,105.65,0.00,1,17.41
+C00582,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00583,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00584,Control,Outer,Older,1,198.10,6.00,1,46.53
+C00587,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00588,Control,Central,New (30 days or less),5,231.55,30.00,0,42.89
+C00589,Control,Central,Older,0,0.00,0.00,0,0.0
+C00591,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00593,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00594,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00598,Free delivery,Harbour,New (30 days or less),4,234.37,0.00,0,22.59
+C00601,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00602,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00604,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00605,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00606,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00607,Free delivery,Outer,Older,1,63.67,0.00,0,6.92
+C00608,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00609,Free delivery,Harbour,Older,4,201.70,0.00,0,14.42
+C00610,Control,Harbour,Older,3,261.61,18.00,0,56.4
+C00611,Control,Central,Older,0,0.00,0.00,0,0.0
+C00613,Free delivery,Harbour,New (30 days or less),2,121.23,0.00,0,12.31
+C00615,Control,Central,Older,0,0.00,0.00,0,0.0
+C00617,Control,Outer,New (30 days or less),1,50.22,6.00,0,9.56
+C00619,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00620,Free delivery,Outer,Older,6,282.13,0.00,0,16.53
+C00623,Free delivery,Central,Older,2,279.62,0.00,0,51.91
+C00624,Control,Central,Older,0,0.00,0.00,0,0.0
+C00625,Control,Outer,Older,1,48.45,6.00,0,9.11
+C00630,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00634,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00635,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00636,Control,Central,Older,1,62.14,6.00,0,12.54
+C00637,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00642,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00644,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00645,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00647,Control,Outer,New (30 days or less),1,201.63,6.00,1,47.41
+C00651,Free delivery,Outer,New (30 days or less),1,43.34,0.00,0,1.84
+C00655,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00656,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00657,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00661,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00663,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00664,Free delivery,Harbour,Older,2,101.91,0.00,0,7.48
+C00666,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00668,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00670,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00680,Control,Central,New (30 days or less),1,56.46,6.00,1,11.12
+C00682,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00683,Control,Harbour,Older,1,44.46,6.00,0,8.12
+C00685,Free delivery,Central,New (30 days or less),1,68.92,0.00,0,8.23
+C00687,Free delivery,Harbour,Older,2,140.63,0.00,1,17.16
+C00689,Control,Central,Older,0,0.00,0.00,0,0.0
+C00690,Free delivery,Harbour,Older,4,260.66,0.00,0,29.17
+C00691,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00692,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00694,Control,Outer,Older,3,173.97,18.00,1,34.49
+C00695,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00696,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00697,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00699,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00700,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00701,Control,Central,Older,0,0.00,0.00,0,0.0
+C00703,Control,Harbour,Older,3,146.18,18.00,0,27.55
+C00704,Free delivery,Central,Older,1,52.23,0.00,0,4.06
+C00706,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00707,Free delivery,Outer,Older,4,197.45,0.00,0,13.36
+C00709,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00713,Control,Harbour,New (30 days or less),2,145.73,12.00,1,30.43
+C00715,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00718,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00719,Control,Harbour,New (30 days or less),1,84.53,6.00,0,18.13
+C00723,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00724,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00725,Free delivery,Central,Older,1,55.58,0.00,0,4.89
+C00727,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00728,Free delivery,Harbour,Older,1,44.06,0.00,0,2.02
+C00730,Free delivery,Outer,Older,1,43.07,0.00,1,1.77
+C00731,Control,Central,Older,0,0.00,0.00,0,0.0
+C00733,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00734,Free delivery,Outer,Older,1,33.33,0.00,0,-0.67
+C00735,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00736,Free delivery,Outer,Older,2,126.79,0.00,0,13.7
+C00738,Control,Central,Older,2,115.54,12.00,0,22.89
+C00739,Control,Outer,Older,2,146.45,12.00,0,30.61
+C00741,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00743,Free delivery,Central,Older,1,77.89,0.00,0,10.47
+C00744,Free delivery,Harbour,Older,2,128.07,0.00,0,14.02
+C00746,Free delivery,Harbour,New (30 days or less),3,124.65,0.00,0,4.16
+C00751,Control,Central,Older,3,250.07,18.00,0,53.52
+C00752,Free delivery,Central,Older,2,106.39,0.00,0,8.6
+C00754,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00758,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00759,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00761,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00763,Control,Outer,Older,2,93.90,12.00,0,17.48
+C00764,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00765,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00766,Control,Harbour,New (30 days or less),2,193.87,12.00,0,42.47
+C00767,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00768,Control,Outer,Older,1,51.80,6.00,0,9.95
+C00772,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00774,Control,Outer,New (30 days or less),8,596.19,48.00,4,125.05
+C00775,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00776,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00778,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00779,Control,Harbour,Older,2,166.66,12.00,1,35.67
+C00780,Free delivery,Harbour,Older,4,180.48,0.00,1,9.12
+C00782,Free delivery,Outer,Older,1,65.79,0.00,1,7.45
+C00783,Control,Outer,Older,1,80.47,6.00,0,17.12
+C00785,Free delivery,Harbour,New (30 days or less),7,430.96,0.00,0,44.74
+C00786,Control,Harbour,Older,1,78.48,6.00,0,16.62
+C00788,Free delivery,Outer,New (30 days or less),1,103.03,0.00,1,16.76
+C00790,Control,Central,Older,1,26.96,6.00,0,3.74
+C00791,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00794,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00795,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00798,Control,Harbour,Older,2,179.36,12.00,1,38.84
+C00799,Free delivery,Harbour,Older,1,40.81,0.00,0,1.2
+C00800,Control,Central,New (30 days or less),2,205.87,12.00,1,45.47
+C00802,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00803,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00806,Free delivery,Outer,Older,4,260.69,0.00,0,29.17
+C00810,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00811,Control,Outer,Older,1,73.40,6.00,0,15.35
+C00812,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00813,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00814,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00815,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00817,Free delivery,Harbour,Older,1,37.12,0.00,0,0.28
+C00818,Control,Harbour,Older,2,179.91,12.00,0,38.98
+C00819,Control,Central,Older,1,78.88,6.00,0,16.72
+C00820,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00821,Control,Outer,Older,3,194.67,18.00,1,39.67
+C00822,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00823,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00825,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00826,Control,Central,New (30 days or less),4,319.68,24.00,1,67.92
+C00827,Control,Central,Older,0,0.00,0.00,0,0.0
+C00828,Free delivery,Outer,Older,2,181.99,0.00,1,27.5
+C00829,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00830,Control,Outer,Older,2,170.67,12.00,0,36.67
+C00833,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00834,Free delivery,Central,New (30 days or less),1,34.30,0.00,0,-0.43
+C00835,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00836,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00837,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00838,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00840,Control,Outer,New (30 days or less),5,303.72,30.00,0,60.93
+C00841,Free delivery,Central,Older,1,68.84,0.00,0,8.21
+C00842,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00844,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00845,Control,Outer,New (30 days or less),2,124.44,12.00,1,25.11
+C00847,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00849,Free delivery,Harbour,Older,2,180.15,0.00,0,27.04
+C00850,Control,Central,Older,0,0.00,0.00,0,0.0
+C00851,Free delivery,Harbour,Older,1,46.15,0.00,0,2.54
+C00852,Control,Central,New (30 days or less),1,101.65,6.00,0,22.41
+C00854,Free delivery,Harbour,Older,1,81.00,0.00,0,11.25
+C00855,Control,Central,Older,0,0.00,0.00,0,0.0
+C00856,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00857,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00858,Free delivery,Outer,New (30 days or less),3,203.84,0.00,2,23.96
+C00859,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00860,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00861,Control,Harbour,New (30 days or less),6,488.81,36.00,1,104.2
+C00862,Control,Central,Older,0,0.00,0.00,0,0.0
+C00864,Free delivery,Harbour,Older,1,66.80,0.00,0,7.7
+C00865,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00867,Control,Outer,Older,1,85.60,6.00,0,18.4
+C00868,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00869,Free delivery,Central,New (30 days or less),3,170.58,0.00,0,15.65
+C00874,Free delivery,Central,New (30 days or less),5,220.34,0.00,1,10.09
+C00876,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00877,Control,Central,New (30 days or less),2,118.07,12.00,0,23.52
+C00879,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00881,Free delivery,Central,Older,6,418.70,0.00,1,50.68
+C00882,Control,Outer,Older,5,319.33,30.00,1,64.83
+C00886,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00888,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00891,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00892,Free delivery,Harbour,Older,3,251.22,0.00,1,35.81
+C00893,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00894,Control,Outer,Older,1,36.01,6.00,0,6.0
+C00895,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00896,Free delivery,Central,New (30 days or less),7,566.98,0.00,0,78.75
+C00900,Free delivery,Central,New (30 days or less),1,97.48,0.00,0,15.37
+C00905,Control,Central,New (30 days or less),3,133.40,18.00,0,24.35
+C00908,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00909,Free delivery,Central,Older,6,387.57,0.00,1,42.89
+C00912,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00915,Free delivery,Outer,New (30 days or less),1,59.43,0.00,1,5.86
+C00916,Free delivery,Outer,Older,4,275.05,0.00,1,32.76
+C00918,Free delivery,Outer,New (30 days or less),2,114.24,0.00,1,10.56
+C00919,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00921,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00922,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00923,Control,Outer,New (30 days or less),4,349.61,24.00,0,75.4
+C00928,Free delivery,Outer,Older,3,195.39,0.00,0,21.85
+C00930,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00933,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00936,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00937,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C00938,Control,Harbour,Older,3,212.96,18.00,0,44.24
+C00939,Control,Harbour,Older,7,481.35,42.00,0,99.34
+C00940,Control,Central,Older,0,0.00,0.00,0,0.0
+C00942,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00943,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00946,Control,Outer,New (30 days or less),4,230.35,24.00,1,45.59
+C00947,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00948,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00951,Free delivery,Central,Older,1,51.18,0.00,0,3.8
+C00952,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00954,Control,Central,Older,0,0.00,0.00,0,0.0
+C00955,Control,Central,Older,0,0.00,0.00,0,0.0
+C00956,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C00957,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00958,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00959,Control,Harbour,New (30 days or less),1,92.52,6.00,0,20.13
+C00960,Control,Harbour,New (30 days or less),1,45.93,6.00,0,8.48
+C00961,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C00964,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00965,Control,Central,Older,1,57.54,6.00,0,11.38
+C00966,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00967,Free delivery,Central,Older,1,43.24,0.00,0,1.81
+C00969,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C00971,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00972,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00973,Control,Central,New (30 days or less),3,218.28,18.00,0,45.57
+C00974,Control,Central,Older,0,0.00,0.00,0,0.0
+C00976,Control,Central,Older,3,174.73,18.00,1,34.68
+C00977,Control,Harbour,Older,1,55.46,6.00,0,10.87
+C00978,Free delivery,Harbour,New (30 days or less),5,209.47,0.00,0,7.37
+C00979,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C00980,Free delivery,Harbour,Older,2,143.70,0.00,0,17.92
+C00981,Control,Harbour,Older,1,158.58,6.00,0,36.65
+C00982,Control,Harbour,Older,1,45.37,6.00,0,8.34
+C00983,Free delivery,Outer,Older,2,131.90,0.00,0,14.98
+C00984,Free delivery,Central,New (30 days or less),3,216.38,0.00,0,27.1
+C00990,Control,Outer,Older,0,0.00,0.00,0,0.0
+C00992,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C00993,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C00996,Control,Harbour,New (30 days or less),1,67.79,6.00,0,13.95
+C00999,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01007,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01008,Free delivery,Harbour,Older,2,174.54,0.00,0,25.64
+C01009,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01010,Control,Outer,New (30 days or less),2,134.53,12.00,0,27.63
+C01011,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01013,Control,Central,Older,7,531.53,42.00,2,111.88
+C01014,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01016,Free delivery,Central,Older,1,96.44,0.00,0,15.11
+C01017,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01018,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01020,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01022,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01025,Free delivery,Harbour,Older,1,41.22,0.00,0,1.3
+C01026,Control,Central,New (30 days or less),4,229.99,24.00,1,45.5
+C01027,Control,Harbour,Older,1,59.05,6.00,0,11.76
+C01028,Free delivery,Harbour,New (30 days or less),1,88.76,0.00,0,13.19
+C01030,Free delivery,Harbour,New (30 days or less),1,63.56,0.00,0,6.89
+C01031,Control,Central,Older,2,144.20,12.00,0,30.05
+C01033,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01034,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01035,Control,Central,Older,0,0.00,0.00,0,0.0
+C01036,Control,Central,Older,6,298.65,36.00,0,56.66
+C01040,Control,Outer,Older,1,41.38,6.00,1,7.34
+C01041,Control,Harbour,Older,1,29.36,6.00,0,4.34
+C01042,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01043,Control,Outer,Older,4,203.50,24.00,1,38.88
+C01045,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01046,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01047,Free delivery,Central,Older,2,122.70,0.00,0,12.68
+C01048,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01049,Free delivery,Harbour,Older,1,69.49,0.00,0,8.37
+C01052,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01053,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01055,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01056,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01057,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01058,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01060,Free delivery,Harbour,Older,3,190.20,0.00,1,20.55
+C01062,Free delivery,Harbour,New (30 days or less),5,336.18,0.00,1,39.05
+C01063,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01067,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01072,Control,Harbour,New (30 days or less),4,300.92,24.00,1,63.23
+C01075,Free delivery,Outer,New (30 days or less),1,39.14,0.00,0,0.79
+C01078,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01079,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01081,Control,Central,Older,1,47.13,6.00,0,8.78
+C01085,Control,Outer,Older,6,311.88,36.00,2,59.97
+C01086,Control,Harbour,Older,1,58.29,6.00,1,11.57
+C01087,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01089,Control,Central,Older,0,0.00,0.00,0,0.0
+C01090,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01091,Free delivery,Harbour,Older,2,75.83,0.00,0,0.96
+C01092,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01093,Control,Harbour,Older,1,20.75,6.00,0,2.19
+C01094,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01095,Control,Central,Older,0,0.00,0.00,0,0.0
+C01096,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01097,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01098,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01099,Free delivery,Harbour,Older,3,196.52,0.00,1,22.13
+C01100,Free delivery,Outer,Older,1,26.36,0.00,1,-2.41
+C01101,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01102,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01103,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01104,Control,Central,Older,1,60.15,6.00,0,12.04
+C01105,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01106,Free delivery,Central,New (30 days or less),2,118.31,0.00,1,11.58
+C01108,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01114,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01117,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01118,Control,Harbour,Older,1,35.55,6.00,0,5.89
+C01119,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01120,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01121,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01123,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01124,Control,Outer,Older,2,128.80,12.00,1,26.2
+C01125,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01126,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01130,Control,Central,Older,0,0.00,0.00,0,0.0
+C01131,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01132,Free delivery,Harbour,Older,2,118.34,0.00,1,11.59
+C01133,Free delivery,Central,Older,5,321.03,0.00,1,35.26
+C01136,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01137,Control,Harbour,Older,1,118.06,6.00,0,26.52
+C01138,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01141,Free delivery,Central,Older,4,225.79,0.00,0,20.45
+C01144,Free delivery,Central,Older,3,161.81,0.00,0,13.45
+C01146,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01147,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01148,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01150,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01152,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01153,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01155,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01157,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01158,Control,Central,Older,0,0.00,0.00,0,0.0
+C01160,Control,Outer,Older,2,107.07,12.00,1,20.77
+C01161,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01163,Control,Central,Older,0,0.00,0.00,0,0.0
+C01164,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01167,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01168,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01170,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01171,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01172,Free delivery,Central,Older,1,47.30,0.00,1,2.82
+C01173,Control,Central,Older,0,0.00,0.00,0,0.0
+C01176,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01177,Control,Harbour,Older,1,67.74,6.00,0,13.93
+C01180,Control,Outer,New (30 days or less),5,379.46,30.00,1,79.86
+C01181,Free delivery,Harbour,Older,1,88.44,0.00,0,13.11
+C01186,Free delivery,Harbour,Older,1,94.24,0.00,0,14.56
+C01189,Free delivery,Central,Older,2,212.90,0.00,0,35.23
+C01192,Free delivery,Central,Older,1,38.05,0.00,0,0.51
+C01194,Free delivery,Harbour,Older,1,53.03,0.00,0,4.26
+C01195,Control,Central,Older,0,0.00,0.00,0,0.0
+C01196,Control,Outer,Older,3,244.78,18.00,1,52.19
+C01198,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01201,Control,Central,Older,1,133.39,6.00,1,30.35
+C01203,Control,Outer,Older,1,39.98,6.00,0,6.99
+C01204,Control,Central,Older,0,0.00,0.00,0,0.0
+C01205,Free delivery,Harbour,New (30 days or less),5,238.56,0.00,0,14.64
+C01206,Free delivery,Central,New (30 days or less),1,45.31,0.00,0,2.33
+C01208,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01209,Free delivery,Harbour,Older,2,71.10,0.00,0,-0.23
+C01210,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01211,Free delivery,Outer,Older,3,151.01,0.00,2,10.75
+C01212,Free delivery,Outer,Older,5,352.97,0.00,1,43.24
+C01213,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01216,Free delivery,Outer,Older,5,262.82,0.00,0,20.71
+C01217,Free delivery,Harbour,Older,1,100.41,0.00,0,16.1
+C01219,Free delivery,Harbour,New (30 days or less),4,343.75,0.00,0,49.94
+C01220,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01221,Free delivery,Outer,Older,1,50.71,0.00,1,3.68
+C01222,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01224,Control,Central,New (30 days or less),4,269.13,24.00,1,55.28
+C01225,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01227,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01228,Control,Outer,Older,1,123.08,6.00,0,27.77
+C01230,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01231,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01232,Control,Central,Older,2,133.74,12.00,0,27.44
+C01234,Control,Central,Older,3,226.30,18.00,0,47.58
+C01235,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01237,Control,Central,Older,1,121.58,6.00,0,27.39
+C01238,Control,Central,Older,0,0.00,0.00,0,0.0
+C01239,Control,Outer,Older,4,400.30,24.00,0,88.08
+C01242,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01243,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01246,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01247,Control,Central,Older,1,111.87,6.00,0,24.97
+C01249,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01251,Control,Central,Older,0,0.00,0.00,0,0.0
+C01253,Control,Harbour,Older,3,145.21,18.00,0,27.3
+C01254,Free delivery,Outer,Older,1,45.17,0.00,0,2.29
+C01256,Free delivery,Central,Older,2,169.23,0.00,0,24.31
+C01257,Free delivery,Central,Older,2,141.75,0.00,0,17.44
+C01260,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01261,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01262,Control,Outer,Older,2,105.95,12.00,1,20.49
+C01264,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01267,Control,Harbour,Older,2,82.32,12.00,0,14.58
+C01268,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01269,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01270,Control,Central,Older,0,0.00,0.00,0,0.0
+C01271,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01272,Control,Harbour,Older,1,95.82,6.00,0,20.96
+C01273,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01274,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01275,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01279,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01280,Control,Central,Older,2,198.54,12.00,0,43.64
+C01281,Control,Harbour,New (30 days or less),2,226.90,12.00,0,50.72
+C01283,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01286,Control,Central,New (30 days or less),1,114.95,6.00,0,25.74
+C01290,Control,Central,Older,1,52.64,6.00,0,10.16
+C01293,Control,Harbour,Older,4,226.24,24.00,1,44.56
+C01294,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01296,Control,Central,New (30 days or less),1,41.34,6.00,0,7.34
+C01297,Control,Central,Older,1,31.09,6.00,0,4.77
+C01299,Free delivery,Central,Older,1,62.00,0.00,0,6.5
+C01300,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01301,Free delivery,Central,New (30 days or less),1,53.86,0.00,0,4.47
+C01302,Control,Harbour,New (30 days or less),5,362.94,30.00,0,75.74
+C01304,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01305,Free delivery,Harbour,Older,1,167.67,0.00,0,32.92
+C01307,Control,Harbour,New (30 days or less),5,368.98,30.00,0,77.25
+C01308,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01309,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01310,Free delivery,Harbour,Older,2,114.70,0.00,2,10.68
+C01313,Control,Outer,Older,1,74.88,6.00,0,15.72
+C01314,Control,Harbour,Older,1,60.26,6.00,0,12.06
+C01320,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01321,Control,Harbour,Older,2,106.36,12.00,0,20.59
+C01324,Free delivery,Harbour,New (30 days or less),2,119.75,0.00,0,11.94
+C01325,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01326,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01328,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01331,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01333,Free delivery,Harbour,Older,1,99.74,0.00,1,15.93
+C01334,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01335,Free delivery,Harbour,New (30 days or less),1,60.29,0.00,0,6.07
+C01336,Control,Central,Older,0,0.00,0.00,0,0.0
+C01337,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01339,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01341,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01342,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01343,Control,Harbour,New (30 days or less),6,488.46,36.00,0,104.12
+C01344,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01345,Control,Outer,New (30 days or less),3,156.17,18.00,1,30.04
+C01347,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01348,Control,Central,Older,2,171.05,12.00,1,36.76
+C01350,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01351,Free delivery,Outer,Older,2,138.97,0.00,1,16.74
+C01352,Free delivery,Outer,New (30 days or less),2,167.81,0.00,0,23.95
+C01354,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01357,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01359,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01365,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01369,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01371,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01375,Control,Outer,Older,1,24.24,6.00,0,3.06
+C01377,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01378,Control,Central,Older,0,0.00,0.00,0,0.0
+C01380,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01381,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01384,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01385,Control,Central,Older,0,0.00,0.00,0,0.0
+C01386,Free delivery,Outer,New (30 days or less),5,342.60,0.00,1,40.65
+C01387,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01388,Control,Central,Older,0,0.00,0.00,0,0.0
+C01390,Free delivery,Outer,Older,7,391.17,0.00,1,34.79
+C01392,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01394,Control,Central,Older,0,0.00,0.00,0,0.0
+C01396,Control,Outer,Older,4,279.36,24.00,2,57.84
+C01397,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01399,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01400,Control,Harbour,New (30 days or less),1,72.24,6.00,1,15.06
+C01402,Free delivery,Outer,Older,2,213.79,0.00,2,35.45
+C01403,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01405,Free delivery,Central,Older,2,131.46,0.00,0,14.87
+C01406,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01407,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01408,Free delivery,Harbour,Older,2,108.75,0.00,0,9.19
+C01410,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01412,Control,Harbour,New (30 days or less),2,203.17,12.00,0,44.79
+C01413,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01414,Control,Outer,Older,1,97.32,6.00,0,21.33
+C01416,Free delivery,Harbour,Older,3,277.82,0.00,1,42.46
+C01420,Control,Outer,Older,1,47.29,6.00,0,8.82
+C01424,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01425,Free delivery,Harbour,New (30 days or less),3,166.68,0.00,0,14.67
+C01426,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01428,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01431,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01432,Control,Central,Older,1,55.77,6.00,0,10.94
+C01433,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01434,Control,Harbour,New (30 days or less),1,124.84,6.00,0,28.21
+C01435,Free delivery,Central,New (30 days or less),1,87.92,0.00,0,12.98
+C01437,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01439,Control,Central,Older,0,0.00,0.00,0,0.0
+C01440,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01441,Free delivery,Outer,Older,1,31.76,0.00,0,-1.06
+C01443,Control,Harbour,Older,4,236.15,24.00,1,47.04
+C01444,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01447,Control,Central,Older,2,177.75,12.00,0,38.44
+C01448,Free delivery,Outer,Older,1,90.93,0.00,0,13.73
+C01449,Free delivery,Outer,New (30 days or less),1,55.28,0.00,1,4.82
+C01451,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01452,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01453,Control,Outer,New (30 days or less),2,112.22,12.00,0,22.06
+C01454,Control,Harbour,New (30 days or less),2,114.48,12.00,0,22.62
+C01456,Free delivery,Central,Older,1,115.59,0.00,1,19.9
+C01457,Control,Central,Older,0,0.00,0.00,0,0.0
+C01458,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01460,Free delivery,Central,Older,3,169.87,0.00,0,15.47
+C01461,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01464,Control,Central,New (30 days or less),1,121.64,6.00,0,27.41
+C01465,Control,Outer,Older,4,241.73,24.00,1,48.43
+C01466,Free delivery,Outer,New (30 days or less),5,233.45,0.00,2,13.36
+C01470,Free delivery,Harbour,Older,1,81.04,0.00,0,11.26
+C01471,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01474,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01475,Free delivery,Harbour,Older,2,164.65,0.00,0,23.16
+C01477,Free delivery,Harbour,Older,1,146.75,0.00,1,27.69
+C01478,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01479,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01480,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01481,Free delivery,Outer,New (30 days or less),2,114.20,0.00,1,10.55
+C01487,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01488,Free delivery,Harbour,Older,1,125.22,0.00,0,22.31
+C01490,Control,Central,Older,1,42.82,6.00,0,7.7
+C01491,Control,Harbour,Older,3,319.16,18.00,0,70.79
+C01492,Free delivery,Outer,New (30 days or less),4,269.19,0.00,2,31.3
+C01496,Free delivery,Central,Older,2,166.63,0.00,0,23.66
+C01497,Control,Central,Older,0,0.00,0.00,0,0.0
+C01498,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01499,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01502,Free delivery,Harbour,Older,3,228.27,0.00,0,30.07
+C01503,Free delivery,Outer,Older,3,262.69,0.00,2,38.67
+C01504,Control,Outer,New (30 days or less),2,131.83,12.00,0,26.96
+C01508,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01510,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01512,Free delivery,Outer,New (30 days or less),1,71.76,0.00,0,8.94
+C01517,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01518,Control,Central,Older,3,164.93,18.00,0,32.23
+C01519,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01520,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01522,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01523,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01524,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01527,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01528,Free delivery,Harbour,Older,1,75.73,0.00,0,9.93
+C01530,Control,Outer,Older,6,415.78,36.00,1,85.95
+C01531,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01534,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01536,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01539,Control,Central,Older,0,0.00,0.00,0,0.0
+C01541,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01543,Control,Outer,Older,1,94.49,6.00,0,20.62
+C01544,Free delivery,Harbour,Older,1,67.31,0.00,0,7.83
+C01545,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01549,Control,Harbour,New (30 days or less),3,229.76,18.00,0,48.44
+C01550,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01552,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01553,Control,Central,Older,1,27.79,6.00,0,3.95
+C01554,Free delivery,Harbour,New (30 days or less),7,496.33,0.00,2,61.08
+C01555,Control,Harbour,Older,1,48.78,6.00,0,9.2
+C01559,Control,Central,Older,4,164.62,24.00,1,29.16
+C01560,Control,Central,Older,0,0.00,0.00,0,0.0
+C01563,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01564,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01566,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01568,Control,Outer,Older,5,372.45,30.00,1,78.11
+C01569,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01571,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01572,Control,Harbour,New (30 days or less),2,127.02,12.00,1,25.75
+C01574,Control,Outer,Older,2,137.52,12.00,0,28.38
+C01575,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01576,Free delivery,Central,New (30 days or less),1,48.42,0.00,1,3.11
+C01577,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01578,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01579,Control,Harbour,Older,3,225.12,18.00,1,47.28
+C01580,Control,Central,Older,0,0.00,0.00,0,0.0
+C01581,Control,Harbour,Older,2,118.67,12.00,1,23.67
+C01585,Free delivery,Central,Older,3,228.79,0.00,0,30.2
+C01586,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01587,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01588,Free delivery,Central,Older,3,178.42,0.00,0,17.6
+C01589,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01591,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01592,Control,Central,Older,0,0.00,0.00,0,0.0
+C01594,Free delivery,Outer,Older,4,180.12,0.00,1,9.03
+C01596,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01599,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01600,Control,Outer,Older,3,223.24,18.00,1,46.81
+C01601,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01602,Control,Central,New (30 days or less),1,86.56,6.00,0,18.64
+C01603,Control,Harbour,Older,2,157.64,12.00,0,33.41
+C01605,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01607,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01608,Free delivery,Outer,Older,3,150.14,0.00,1,10.53
+C01610,Control,Harbour,New (30 days or less),1,55.30,6.00,0,10.83
+C01611,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01613,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01615,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01618,Control,Central,Older,0,0.00,0.00,0,0.0
+C01619,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01620,Free delivery,Central,Older,4,352.27,0.00,0,52.07
+C01622,Free delivery,Harbour,Older,2,168.50,0.00,0,24.13
+C01624,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01630,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01635,Free delivery,Central,Older,3,154.86,0.00,1,11.72
+C01636,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01637,Control,Outer,New (30 days or less),2,103.56,12.00,0,19.89
+C01638,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01641,Control,Central,Older,1,69.42,6.00,0,14.36
+C01643,Control,Harbour,Older,2,106.17,12.00,0,20.54
+C01648,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01649,Control,Harbour,New (30 days or less),2,104.57,12.00,0,20.14
+C01650,Control,Central,New (30 days or less),4,488.25,24.00,1,110.06
+C01653,Control,Central,Older,2,139.70,12.00,0,28.92
+C01657,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01658,Control,Outer,Older,1,100.60,6.00,0,22.15
+C01659,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01661,Free delivery,Harbour,New (30 days or less),5,212.78,0.00,0,8.2
+C01662,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01663,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01664,Control,Outer,Older,1,61.39,6.00,0,12.35
+C01666,Control,Central,Older,0,0.00,0.00,0,0.0
+C01667,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01670,Free delivery,Outer,Older,1,51.27,0.00,0,3.82
+C01673,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01678,Control,Harbour,New (30 days or less),1,53.36,6.00,0,10.34
+C01682,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01683,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01684,Control,Harbour,New (30 days or less),2,152.92,12.00,0,32.23
+C01685,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01689,Free delivery,Outer,Older,1,31.71,0.00,0,-1.07
+C01691,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01694,Free delivery,Harbour,Older,2,117.27,0.00,0,11.32
+C01695,Control,Central,New (30 days or less),4,287.37,24.00,1,59.84
+C01697,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01698,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01700,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01701,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01702,Free delivery,Outer,Older,2,80.67,0.00,0,2.17
+C01703,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01704,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01705,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01707,Free delivery,Harbour,New (30 days or less),4,334.62,0.00,1,47.66
+C01708,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01710,Control,Harbour,Older,1,103.58,6.00,0,22.9
+C01711,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01713,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01714,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01720,Free delivery,Harbour,New (30 days or less),1,39.54,0.00,0,0.88
+C01725,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01726,Free delivery,Central,New (30 days or less),3,190.29,0.00,1,20.57
+C01727,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01728,Control,Central,Older,0,0.00,0.00,0,0.0
+C01729,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01731,Free delivery,Outer,New (30 days or less),1,52.12,0.00,0,4.03
+C01732,Control,Outer,Older,1,74.32,6.00,0,15.58
+C01734,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01737,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01738,Control,Outer,Older,4,318.54,24.00,2,67.64
+C01740,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01741,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01746,Control,Harbour,Older,5,367.34,30.00,0,76.83
+C01747,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01749,Free delivery,Central,Older,1,57.98,0.00,1,5.49
+C01750,Control,Central,New (30 days or less),2,77.64,12.00,0,13.41
+C01751,Control,Central,Older,0,0.00,0.00,0,0.0
+C01753,Control,Outer,Older,2,143.54,12.00,1,29.89
+C01755,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01758,Free delivery,Harbour,New (30 days or less),4,354.20,0.00,0,52.55
+C01765,Free delivery,Outer,New (30 days or less),2,108.56,0.00,0,9.14
+C01767,Control,Central,Older,0,0.00,0.00,0,0.0
+C01768,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01769,Control,Central,Older,1,99.82,6.00,0,21.96
+C01772,Free delivery,Harbour,Older,3,236.71,0.00,1,32.18
+C01773,Control,Central,Older,0,0.00,0.00,0,0.0
+C01776,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01777,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01778,Free delivery,Harbour,Older,1,58.40,0.00,0,5.6
+C01779,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01782,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01783,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01784,Free delivery,Central,Older,1,40.39,0.00,0,1.1
+C01785,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01786,Control,Central,Older,2,138.45,12.00,0,28.61
+C01787,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01789,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01791,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01793,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01794,Control,Central,Older,1,77.74,6.00,0,16.43
+C01795,Control,Outer,Older,1,86.49,6.00,0,18.62
+C01796,Control,Central,Older,0,0.00,0.00,0,0.0
+C01797,Control,Outer,Older,1,71.01,6.00,0,14.75
+C01799,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01800,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C01801,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01803,Free delivery,Harbour,New (30 days or less),1,82.42,0.00,0,11.61
+C01804,Control,Harbour,Older,1,42.72,6.00,0,7.68
+C01805,Control,Central,New (30 days or less),1,102.75,6.00,0,22.69
+C01806,Free delivery,Harbour,Older,1,50.05,0.00,0,3.51
+C01807,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01808,Control,Central,Older,0,0.00,0.00,0,0.0
+C01809,Free delivery,Harbour,Older,2,160.14,0.00,0,22.03
+C01810,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01811,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01815,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01817,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01819,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01820,Control,Central,Older,0,0.00,0.00,0,0.0
+C01824,Free delivery,Harbour,Older,1,90.99,0.00,0,13.75
+C01825,Free delivery,Central,New (30 days or less),3,217.48,0.00,0,27.37
+C01826,Free delivery,Central,Older,2,96.76,0.00,1,6.19
+C01829,Free delivery,Outer,Older,1,61.86,0.00,0,6.47
+C01830,Free delivery,Harbour,New (30 days or less),3,236.51,0.00,0,32.13
+C01831,Control,Outer,Older,3,244.08,18.00,1,52.02
+C01832,Free delivery,Outer,Older,2,150.84,0.00,1,19.71
+C01833,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01834,Control,Central,Older,2,315.68,12.00,0,72.92
+C01835,Free delivery,Central,New (30 days or less),1,92.59,0.00,0,14.15
+C01836,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01838,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01839,Control,Harbour,Older,2,187.43,12.00,0,40.86
+C01840,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01841,Control,Central,Older,1,48.73,6.00,0,9.18
+C01842,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01843,Control,Central,Older,0,0.00,0.00,0,0.0
+C01846,Control,Harbour,Older,2,140.19,12.00,0,29.05
+C01847,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01849,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01850,Control,Outer,Older,3,194.78,18.00,2,39.69
+C01852,Free delivery,Harbour,Older,2,136.35,0.00,2,16.09
+C01854,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01855,Control,Central,Older,0,0.00,0.00,0,0.0
+C01856,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01857,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01860,Control,Central,Older,0,0.00,0.00,0,0.0
+C01861,Free delivery,Harbour,Older,2,112.14,0.00,0,10.04
+C01864,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01866,Free delivery,Outer,Older,4,324.77,0.00,1,45.19
+C01867,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01868,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01869,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01873,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01875,Free delivery,Central,Older,5,284.26,0.00,0,26.07
+C01876,Free delivery,Harbour,Older,1,61.22,0.00,0,6.31
+C01877,Free delivery,Central,Older,2,112.20,0.00,0,10.05
+C01878,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01879,Free delivery,Outer,New (30 days or less),1,37.76,0.00,0,0.44
+C01880,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01882,Free delivery,Outer,New (30 days or less),1,65.85,0.00,0,7.46
+C01883,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01884,Control,Central,Older,0,0.00,0.00,0,0.0
+C01885,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01886,Control,Harbour,Older,2,110.70,12.00,0,21.67
+C01890,Control,Central,Older,1,39.23,6.00,0,6.81
+C01891,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01894,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01895,Control,Outer,Older,3,176.26,18.00,0,35.07
+C01897,Free delivery,Harbour,Older,6,483.52,0.00,0,66.88
+C01898,Control,Central,Older,1,69.82,6.00,0,14.45
+C01899,Control,Outer,Older,4,266.44,24.00,1,54.61
+C01903,Free delivery,Harbour,Older,9,675.05,0.00,0,87.76
+C01905,Control,Harbour,Older,2,156.53,12.00,2,33.13
+C01907,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01908,Control,Central,Older,0,0.00,0.00,0,0.0
+C01910,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01911,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01913,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01916,Control,Central,Older,5,307.83,30.00,1,61.96
+C01917,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01919,Control,Central,Older,0,0.00,0.00,0,0.0
+C01920,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01921,Control,Outer,New (30 days or less),1,47.66,6.00,0,8.91
+C01924,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01927,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01928,Free delivery,Harbour,Older,1,68.13,0.00,0,8.03
+C01930,Control,Central,Older,0,0.00,0.00,0,0.0
+C01931,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01932,Free delivery,Harbour,Older,3,291.54,0.00,0,45.89
+C01936,Free delivery,Harbour,Older,1,72.93,0.00,0,9.23
+C01937,Control,Central,Older,0,0.00,0.00,0,0.0
+C01939,Free delivery,Outer,New (30 days or less),2,140.12,0.00,0,17.03
+C01940,Control,Central,Older,0,0.00,0.00,0,0.0
+C01941,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01945,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01947,Control,Central,Older,0,0.00,0.00,0,0.0
+C01949,Control,Outer,Older,0,0.00,0.00,0,0.0
+C01950,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01951,Control,Outer,Older,1,58.64,6.00,0,11.66
+C01952,Free delivery,Harbour,Older,4,192.93,0.00,1,12.23
+C01953,Control,Outer,Older,2,169.14,12.00,0,36.28
+C01954,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01956,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01957,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01958,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01960,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01961,Control,Central,Older,0,0.00,0.00,0,0.0
+C01963,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01967,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01970,Free delivery,Central,Older,1,28.04,0.00,0,-1.99
+C01971,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01972,Control,Outer,Older,4,199.51,24.00,0,37.88
+C01973,Free delivery,Central,Older,2,106.51,0.00,0,8.63
+C01977,Free delivery,Outer,Older,1,97.90,0.00,0,15.48
+C01979,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01981,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C01982,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C01983,Control,Central,Older,1,43.43,6.00,0,7.86
+C01985,Free delivery,Outer,Older,2,133.01,0.00,0,15.25
+C01986,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C01988,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C01989,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C01991,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C01992,Control,Central,New (30 days or less),2,113.19,12.00,0,22.3
+C01993,Control,Central,Older,0,0.00,0.00,0,0.0
+C01996,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02000,Free delivery,Outer,New (30 days or less),2,152.19,0.00,1,20.05
+C02001,Free delivery,Outer,Older,2,129.08,0.00,0,14.27
+C02003,Free delivery,Harbour,New (30 days or less),1,40.65,0.00,0,1.16
+C02005,Control,Central,Older,0,0.00,0.00,0,0.0
+C02009,Control,Harbour,Older,1,47.69,6.00,0,8.92
+C02010,Free delivery,Harbour,Older,1,93.52,0.00,1,14.38
+C02012,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02013,Free delivery,Harbour,Older,1,68.44,0.00,0,8.11
+C02014,Control,Harbour,Older,1,75.17,6.00,0,15.79
+C02015,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02017,Control,Outer,Older,1,67.93,6.00,0,13.98
+C02019,Control,Central,Older,0,0.00,0.00,0,0.0
+C02021,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02022,Free delivery,Harbour,Older,1,44.93,0.00,0,2.23
+C02025,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02026,Free delivery,Harbour,New (30 days or less),1,98.16,0.00,0,15.54
+C02027,Control,Central,New (30 days or less),3,157.22,18.00,1,30.31
+C02028,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02033,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02036,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02039,Control,Central,Older,0,0.00,0.00,0,0.0
+C02040,Control,Central,Older,5,325.83,30.00,1,66.46
+C02042,Control,Outer,Older,1,63.50,6.00,0,12.88
+C02044,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02045,Free delivery,Outer,Older,1,58.83,0.00,0,5.71
+C02046,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02047,Free delivery,Central,Older,1,106.71,0.00,0,17.68
+C02049,Free delivery,Outer,Older,6,409.40,0.00,2,48.35
+C02050,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02053,Free delivery,Harbour,Older,2,98.49,0.00,1,6.62
+C02054,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02055,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02058,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02060,Free delivery,Harbour,Older,1,28.24,0.00,0,-1.94
+C02062,Control,Harbour,Older,1,67.27,6.00,0,13.82
+C02063,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02064,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02065,Free delivery,Central,Older,2,119.43,0.00,0,11.86
+C02067,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02068,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02071,Free delivery,Central,New (30 days or less),1,39.30,0.00,0,0.82
+C02072,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02073,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02074,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02075,Control,Central,Older,0,0.00,0.00,0,0.0
+C02077,Free delivery,Outer,New (30 days or less),1,38.74,0.00,0,0.69
+C02078,Free delivery,Central,Older,2,107.41,0.00,0,8.85
+C02080,Control,Outer,Older,2,145.78,12.00,0,30.45
+C02081,Free delivery,Harbour,Older,5,236.86,0.00,0,14.22
+C02082,Control,Harbour,Older,10,708.45,60.00,1,147.11
+C02083,Control,Outer,Older,2,55.15,12.00,1,7.79
+C02087,Control,Central,New (30 days or less),4,301.71,24.00,1,63.43
+C02088,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02089,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02090,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02091,Control,Harbour,Older,3,226.84,18.00,0,47.71
+C02093,Free delivery,Central,Older,2,307.38,0.00,0,58.85
+C02095,Control,Central,Older,0,0.00,0.00,0,0.0
+C02097,Free delivery,Harbour,New (30 days or less),1,139.89,0.00,0,25.97
+C02099,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02103,Control,Harbour,Older,4,259.75,24.00,0,52.94
+C02104,Free delivery,Harbour,New (30 days or less),1,62.68,0.00,0,6.67
+C02105,Control,Outer,Older,2,101.29,12.00,1,19.32
+C02106,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02107,Control,Central,Older,0,0.00,0.00,0,0.0
+C02108,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02110,Control,Central,Older,1,77.66,6.00,0,16.42
+C02111,Free delivery,Central,Older,1,50.53,0.00,1,3.63
+C02113,Control,Central,Older,1,35.74,6.00,0,5.94
+C02121,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02125,Free delivery,Outer,Older,1,40.28,0.00,1,1.07
+C02126,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02127,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02128,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02130,Control,Outer,Older,1,157.41,6.00,1,36.35
+C02134,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02139,Control,Outer,New (30 days or less),1,57.44,6.00,0,11.36
+C02141,Free delivery,Outer,Older,3,212.17,0.00,1,26.04
+C02144,Free delivery,Central,Older,3,187.35,0.00,0,19.84
+C02146,Control,Harbour,Older,4,308.04,24.00,0,65.01
+C02147,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02149,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02153,Control,Harbour,Older,1,65.06,6.00,0,13.27
+C02154,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02156,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02157,Control,Harbour,Older,1,92.45,6.00,1,20.11
+C02158,Free delivery,Central,Older,5,322.13,0.00,0,35.53
+C02159,Free delivery,Harbour,New (30 days or less),10,594.36,0.00,0,58.59
+C02161,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02162,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02163,Control,Harbour,Older,3,154.49,18.00,0,29.62
+C02164,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02166,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02167,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02168,Free delivery,Outer,New (30 days or less),7,461.81,0.00,1,52.45
+C02169,Control,Outer,Older,2,118.52,12.00,1,23.63
+C02172,Control,Harbour,Older,1,61.64,6.00,0,12.41
+C02174,Control,Harbour,New (30 days or less),2,113.61,12.00,0,22.4
+C02176,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02177,Control,Harbour,New (30 days or less),1,34.47,6.00,0,5.62
+C02180,Control,Harbour,Older,4,197.64,24.00,2,37.41
+C02181,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02182,Free delivery,Harbour,Older,1,54.71,0.00,1,4.68
+C02183,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02187,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02189,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02194,Control,Central,New (30 days or less),2,126.54,12.00,0,25.64
+C02196,Free delivery,Central,Older,5,422.30,0.00,0,60.58
+C02201,Free delivery,Central,New (30 days or less),2,112.78,0.00,0,10.2
+C02203,Control,Central,Older,0,0.00,0.00,0,0.0
+C02204,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02205,Control,Central,Older,0,0.00,0.00,0,0.0
+C02208,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02210,Free delivery,Outer,Older,3,129.09,0.00,2,5.27
+C02211,Free delivery,Central,Older,1,37.02,0.00,0,0.26
+C02212,Free delivery,Outer,Older,1,119.72,0.00,0,20.93
+C02213,Control,Harbour,Older,2,81.37,12.00,0,14.34
+C02214,Free delivery,Outer,Older,3,104.26,0.00,1,-0.93
+C02218,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02220,Free delivery,Outer,Older,1,117.84,0.00,1,20.46
+C02223,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02225,Free delivery,Harbour,New (30 days or less),1,93.13,0.00,0,14.28
+C02226,Free delivery,Harbour,New (30 days or less),1,61.04,0.00,0,6.26
+C02228,Free delivery,Harbour,Older,1,71.40,0.00,0,8.85
+C02231,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02232,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02233,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02234,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02236,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02237,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02238,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02240,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02245,Control,Central,Older,0,0.00,0.00,0,0.0
+C02247,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02249,Control,Outer,Older,1,71.87,6.00,0,14.97
+C02250,Control,Outer,New (30 days or less),1,92.36,6.00,0,20.09
+C02251,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02252,Free delivery,Harbour,Older,2,82.28,0.00,0,2.57
+C02253,Free delivery,Outer,Older,5,318.98,0.00,2,34.75
+C02256,Free delivery,Outer,Older,1,56.44,0.00,0,5.11
+C02258,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02262,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02263,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02265,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02266,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02267,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02271,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02273,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02278,Control,Harbour,New (30 days or less),4,302.71,24.00,0,63.68
+C02279,Control,Central,Older,0,0.00,0.00,0,0.0
+C02280,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02281,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02282,Free delivery,Harbour,New (30 days or less),1,86.56,0.00,0,12.64
+C02283,Control,Central,Older,4,161.92,24.00,0,28.48
+C02287,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02288,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02289,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02294,Control,Outer,New (30 days or less),1,29.90,6.00,1,4.47
+C02295,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02296,Free delivery,Harbour,Older,3,228.36,0.00,0,30.09
+C02297,Control,Central,Older,4,264.04,24.00,1,54.01
+C02301,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02302,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02303,Free delivery,Central,Older,2,110.92,0.00,0,9.73
+C02305,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02306,Free delivery,Outer,Older,1,58.23,0.00,0,5.56
+C02308,Free delivery,Harbour,New (30 days or less),2,85.36,0.00,1,3.34
+C02313,Free delivery,Harbour,Older,3,180.90,0.00,1,18.23
+C02314,Control,Harbour,Older,1,33.56,6.00,0,5.39
+C02315,Control,Central,Older,0,0.00,0.00,0,0.0
+C02316,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02317,Free delivery,Central,Older,3,153.97,0.00,0,11.49
+C02318,Control,Harbour,New (30 days or less),1,99.50,6.00,1,21.88
+C02319,Free delivery,Central,Older,6,486.90,0.00,0,67.72
+C02323,Control,Central,Older,0,0.00,0.00,0,0.0
+C02324,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02327,Free delivery,Harbour,Older,2,130.56,0.00,0,14.64
+C02328,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02330,Free delivery,Central,Older,2,124.27,0.00,0,13.07
+C02331,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02336,Free delivery,Outer,Older,1,76.97,0.00,0,10.24
+C02337,Control,Central,Older,4,318.18,24.00,1,67.55
+C02339,Free delivery,Outer,Older,2,106.21,0.00,1,8.55
+C02340,Control,Outer,Older,5,399.61,30.00,1,84.9
+C02343,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02344,Free delivery,Central,Older,2,100.48,0.00,0,7.12
+C02345,Control,Harbour,Older,2,122.86,12.00,1,24.72
+C02347,Control,Harbour,Older,1,119.77,6.00,0,26.94
+C02349,Control,Harbour,New (30 days or less),1,109.98,6.00,0,24.5
+C02350,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02352,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02353,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02357,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02358,Free delivery,Harbour,New (30 days or less),1,160.20,0.00,0,31.05
+C02359,Free delivery,Outer,New (30 days or less),3,174.40,0.00,0,16.6
+C02362,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02363,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02364,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02368,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02369,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02370,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02371,Control,Harbour,New (30 days or less),3,138.26,18.00,0,25.57
+C02374,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02375,Control,Outer,Older,4,288.29,24.00,0,60.07
+C02377,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02378,Free delivery,Harbour,New (30 days or less),2,242.33,0.00,0,42.58
+C02379,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02380,Control,Outer,New (30 days or less),1,62.99,6.00,0,12.75
+C02381,Control,Outer,New (30 days or less),4,326.90,24.00,0,69.72
+C02382,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02385,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02387,Control,Harbour,Older,1,50.42,6.00,0,9.61
+C02390,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02391,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02395,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02396,Control,Harbour,Older,2,180.34,12.00,1,39.09
+C02398,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02400,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02401,Control,Outer,New (30 days or less),1,16.84,6.00,0,1.21
+C02402,Free delivery,Harbour,Older,2,156.41,0.00,1,21.1
+C02403,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02404,Control,Harbour,Older,1,80.56,6.00,0,17.14
+C02406,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02407,Free delivery,Outer,New (30 days or less),3,172.05,0.00,0,16.01
+C02409,Control,Harbour,Older,2,82.64,12.00,0,14.66
+C02410,Control,Central,Older,0,0.00,0.00,0,0.0
+C02412,Free delivery,Harbour,Older,3,181.12,0.00,0,18.28
+C02414,Control,Central,Older,0,0.00,0.00,0,0.0
+C02415,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02416,Control,Central,Older,3,256.55,18.00,0,55.14
+C02418,Control,Harbour,Older,1,64.11,6.00,0,13.03
+C02420,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02421,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02422,Free delivery,Central,New (30 days or less),2,87.42,0.00,2,3.86
+C02423,Control,Central,New (30 days or less),9,819.63,54.00,0,177.91
+C02424,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02426,Control,Central,Older,1,142.73,6.00,1,32.68
+C02427,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02429,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02432,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02433,Free delivery,Harbour,Older,5,262.33,0.00,1,20.58
+C02435,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02438,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02439,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02440,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02442,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02443,Free delivery,Harbour,Older,2,91.12,0.00,0,4.78
+C02445,Free delivery,Central,New (30 days or less),1,39.11,0.00,1,0.78
+C02446,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02447,Control,Central,Older,0,0.00,0.00,0,0.0
+C02448,Free delivery,Harbour,Older,1,145.20,0.00,0,27.3
+C02450,Free delivery,Central,Older,1,123.21,0.00,0,21.8
+C02451,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02452,Free delivery,Harbour,New (30 days or less),3,213.91,0.00,1,26.48
+C02454,Free delivery,Harbour,Older,7,397.05,0.00,0,36.26
+C02456,Free delivery,Harbour,Older,1,55.02,0.00,0,4.76
+C02460,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02462,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02464,Control,Harbour,Older,2,108.23,12.00,0,21.06
+C02466,Control,Central,New (30 days or less),4,195.81,24.00,0,36.95
+C02468,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02469,Control,Central,Older,0,0.00,0.00,0,0.0
+C02470,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02473,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02476,Free delivery,Outer,New (30 days or less),4,229.79,0.00,2,21.45
+C02477,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02478,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02479,Control,Central,Older,0,0.00,0.00,0,0.0
+C02482,Free delivery,Outer,Older,3,170.87,0.00,1,15.72
+C02484,Control,Central,Older,0,0.00,0.00,0,0.0
+C02485,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02486,Control,Central,Older,0,0.00,0.00,0,0.0
+C02487,Control,Harbour,Older,1,62.25,6.00,0,12.56
+C02491,Control,Harbour,Older,2,181.37,12.00,0,39.34
+C02494,Free delivery,Outer,Older,1,48.10,0.00,1,3.03
+C02498,Control,Central,Older,1,41.54,6.00,0,7.38
+C02500,Control,Central,Older,0,0.00,0.00,0,0.0
+C02502,Free delivery,Central,Older,5,367.54,0.00,2,46.89
+C02504,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02505,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02507,Free delivery,Harbour,Older,5,410.16,0.00,1,57.54
+C02512,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02515,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02516,Free delivery,Central,Older,1,43.72,0.00,0,1.93
+C02517,Control,Harbour,Older,1,40.34,6.00,0,7.09
+C02520,Free delivery,Harbour,Older,6,366.91,0.00,0,37.73
+C02521,Free delivery,Central,New (30 days or less),5,537.60,0.00,1,89.4
+C02523,Free delivery,Harbour,New (30 days or less),2,115.84,0.00,0,10.96
+C02524,Control,Central,Older,0,0.00,0.00,0,0.0
+C02525,Free delivery,Harbour,Older,1,43.36,0.00,0,1.84
+C02526,Control,Harbour,Older,3,157.05,18.00,0,30.26
+C02529,Control,Central,Older,0,0.00,0.00,0,0.0
+C02530,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02532,Free delivery,Harbour,Older,1,69.24,0.00,0,8.31
+C02534,Control,Harbour,Older,3,163.21,18.00,0,31.8
+C02538,Control,Outer,New (30 days or less),1,30.55,6.00,1,4.64
+C02539,Free delivery,Central,Older,2,87.65,0.00,0,3.91
+C02540,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02541,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02543,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02544,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02546,Control,Harbour,Older,2,75.17,12.00,0,12.79
+C02547,Control,Central,Older,2,194.00,12.00,0,42.5
+C02551,Free delivery,Outer,Older,1,39.76,0.00,0,0.94
+C02554,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02555,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02562,Control,Harbour,New (30 days or less),1,27.33,6.00,0,3.83
+C02563,Free delivery,Harbour,Older,1,27.93,0.00,0,-2.02
+C02566,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02567,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02569,Control,Harbour,Older,7,404.92,42.00,3,80.23
+C02571,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02572,Free delivery,Central,New (30 days or less),2,186.67,0.00,1,28.67
+C02575,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02577,Free delivery,Harbour,Older,2,138.71,0.00,0,16.68
+C02578,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02579,Control,Harbour,New (30 days or less),5,322.22,30.00,1,65.56
+C02580,Control,Harbour,Older,2,104.22,12.00,0,20.06
+C02585,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02586,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02587,Control,Central,Older,0,0.00,0.00,0,0.0
+C02589,Control,Outer,New (30 days or less),1,45.33,6.00,0,8.33
+C02590,Free delivery,Harbour,Older,1,151.95,0.00,0,28.99
+C02591,Free delivery,Harbour,Older,4,283.39,0.00,1,34.85
+C02592,Free delivery,Harbour,Older,2,183.50,0.00,1,27.88
+C02594,Free delivery,Central,Older,3,182.23,0.00,0,18.56
+C02595,Control,Central,Older,0,0.00,0.00,0,0.0
+C02597,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02598,Control,Central,Older,0,0.00,0.00,0,0.0
+C02599,Free delivery,Harbour,Older,3,170.56,0.00,2,15.64
+C02600,Free delivery,Central,New (30 days or less),1,38.30,0.00,0,0.57
+C02601,Free delivery,Harbour,Older,3,139.66,0.00,0,7.91
+C02602,Free delivery,Outer,Older,3,315.12,0.00,1,51.78
+C02603,Free delivery,Central,Older,2,178.96,0.00,0,26.74
+C02612,Control,Central,Older,0,0.00,0.00,0,0.0
+C02615,Free delivery,Harbour,Older,5,321.81,0.00,0,35.45
+C02616,Control,Central,Older,0,0.00,0.00,0,0.0
+C02618,Free delivery,Central,Older,2,111.01,0.00,0,9.75
+C02621,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02623,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02628,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02631,Free delivery,Harbour,Older,2,170.37,0.00,0,24.59
+C02632,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02634,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02638,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02639,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02640,Free delivery,Outer,New (30 days or less),5,398.90,0.00,2,54.72
+C02641,Free delivery,Outer,Older,3,303.78,0.00,1,48.94
+C02644,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02646,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02647,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02648,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02649,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02650,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02652,Free delivery,Harbour,Older,2,103.41,0.00,0,7.85
+C02653,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02654,Control,Harbour,New (30 days or less),1,30.10,6.00,0,4.53
+C02655,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02657,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02658,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02659,Free delivery,Harbour,Older,1,76.14,0.00,0,10.04
+C02661,Control,Central,Older,0,0.00,0.00,0,0.0
+C02663,Control,Central,New (30 days or less),4,286.44,24.00,1,59.61
+C02665,Control,Central,Older,0,0.00,0.00,0,0.0
+C02666,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02668,Free delivery,Central,Older,1,95.92,0.00,0,14.98
+C02673,Control,Central,New (30 days or less),1,76.06,6.00,0,16.02
+C02674,Free delivery,Central,Older,2,111.82,0.00,1,9.95
+C02675,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02676,Control,Central,Older,0,0.00,0.00,0,0.0
+C02678,Control,Central,Older,0,0.00,0.00,0,0.0
+C02680,Control,Outer,Older,5,373.25,30.00,2,78.31
+C02681,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02682,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02683,Control,Outer,New (30 days or less),3,253.38,18.00,2,54.35
+C02685,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02686,Control,Central,Older,0,0.00,0.00,0,0.0
+C02689,Free delivery,Central,Older,5,359.07,0.00,1,44.77
+C02690,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02692,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02693,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02695,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02696,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02698,Control,Outer,Older,2,166.47,12.00,1,35.62
+C02699,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02701,Free delivery,Central,Older,1,46.95,0.00,0,2.74
+C02703,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02706,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02714,Free delivery,Harbour,Older,1,108.75,0.00,0,18.19
+C02719,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02724,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02725,Control,Central,Older,3,224.50,18.00,0,47.13
+C02727,Control,Harbour,New (30 days or less),1,96.98,6.00,0,21.25
+C02728,Free delivery,Harbour,Older,4,157.56,0.00,0,3.39
+C02729,Free delivery,Central,Older,2,66.06,0.00,1,-1.48
+C02730,Control,Central,Older,0,0.00,0.00,0,0.0
+C02732,Control,Harbour,Older,1,84.39,6.00,0,18.1
+C02733,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02734,Control,Central,Older,0,0.00,0.00,0,0.0
+C02735,Control,Central,Older,0,0.00,0.00,0,0.0
+C02736,Control,Central,Older,0,0.00,0.00,0,0.0
+C02738,Control,Harbour,Older,1,132.66,6.00,0,30.17
+C02739,Control,Harbour,Older,1,63.69,6.00,0,12.92
+C02740,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02741,Free delivery,Outer,Older,1,68.43,0.00,1,8.11
+C02742,Control,Central,Older,6,398.13,36.00,2,81.53
+C02744,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02746,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02747,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02748,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02750,Free delivery,Harbour,Older,2,105.38,0.00,0,8.34
+C02751,Control,Central,Older,0,0.00,0.00,0,0.0
+C02752,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02754,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02756,Free delivery,Harbour,New (30 days or less),3,126.18,0.00,0,4.55
+C02760,Control,Central,Older,0,0.00,0.00,0,0.0
+C02762,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02763,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02766,Free delivery,Harbour,Older,1,85.12,0.00,0,12.28
+C02767,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02768,Free delivery,Outer,Older,8,442.55,0.00,2,38.64
+C02770,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02772,Free delivery,Outer,Older,10,611.42,0.00,2,62.85
+C02774,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02775,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02781,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02782,Free delivery,Outer,Older,3,170.85,0.00,1,15.71
+C02785,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02788,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02790,Control,Central,New (30 days or less),1,54.27,6.00,0,10.57
+C02791,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02793,Control,Harbour,Older,3,190.89,18.00,0,38.72
+C02795,Free delivery,Central,New (30 days or less),10,513.63,0.00,1,38.41
+C02796,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02798,Control,Central,Older,0,0.00,0.00,0,0.0
+C02801,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02803,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02804,Free delivery,Outer,Older,3,273.85,0.00,0,41.46
+C02806,Control,Central,Older,0,0.00,0.00,0,0.0
+C02807,Control,Harbour,Older,2,154.66,12.00,1,32.67
+C02810,Control,Outer,Older,3,319.40,18.00,2,70.85
+C02811,Control,Central,Older,2,126.12,12.00,0,25.53
+C02812,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02813,Free delivery,Harbour,Older,4,310.61,0.00,0,41.65
+C02816,Control,Central,Older,0,0.00,0.00,0,0.0
+C02817,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02818,Free delivery,Harbour,Older,3,204.67,0.00,1,24.17
+C02819,Control,Central,Older,0,0.00,0.00,0,0.0
+C02820,Free delivery,Harbour,Older,3,225.83,0.00,0,29.46
+C02821,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02824,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02825,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02827,Free delivery,Harbour,Older,1,38.92,0.00,0,0.73
+C02829,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02830,Free delivery,Central,Older,3,167.93,0.00,0,14.98
+C02831,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02832,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02833,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02835,Control,Central,Older,0,0.00,0.00,0,0.0
+C02836,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02837,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02838,Control,Harbour,New (30 days or less),1,47.36,6.00,0,8.84
+C02840,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02841,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02842,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02843,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02844,Free delivery,Central,Older,3,229.63,0.00,0,30.41
+C02847,Control,Outer,Older,1,73.21,6.00,0,15.3
+C02848,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02851,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02857,Control,Outer,Older,3,131.23,18.00,0,23.81
+C02858,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02859,Free delivery,Harbour,Older,5,275.38,0.00,0,23.85
+C02863,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02869,Free delivery,Central,Older,4,274.97,0.00,1,32.74
+C02870,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02871,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02874,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02875,Free delivery,Harbour,New (30 days or less),3,219.46,0.00,1,27.87
+C02878,Control,Central,New (30 days or less),4,201.75,24.00,0,38.44
+C02879,Free delivery,Central,Older,1,104.02,0.00,1,17.01
+C02881,Control,Central,Older,0,0.00,0.00,0,0.0
+C02882,Control,Harbour,Older,1,117.88,6.00,0,26.47
+C02883,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02884,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02885,Control,Central,Older,2,89.50,12.00,0,16.38
+C02886,Free delivery,Outer,Older,6,362.08,0.00,2,36.52
+C02889,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02890,Free delivery,Harbour,Older,2,146.98,0.00,0,18.74
+C02894,Control,Central,New (30 days or less),2,106.96,12.00,0,20.74
+C02897,Control,Central,Older,2,112.02,12.00,1,22.0
+C02898,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02900,Free delivery,Central,Older,3,175.92,0.00,1,16.98
+C02901,Control,Central,Older,2,153.43,12.00,0,32.36
+C02902,Control,Central,Older,0,0.00,0.00,0,0.0
+C02904,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02906,Free delivery,Central,Older,2,128.53,0.00,0,14.13
+C02909,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02910,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02911,Free delivery,Harbour,New (30 days or less),2,318.94,0.00,0,61.74
+C02912,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02913,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02915,Control,Central,Older,1,66.62,6.00,1,13.66
+C02916,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02918,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02919,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02920,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02924,Control,Central,Older,0,0.00,0.00,0,0.0
+C02925,Control,Harbour,Older,3,117.71,18.00,1,20.43
+C02926,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02927,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02928,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02929,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02930,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02931,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02933,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02935,Control,Central,Older,1,181.49,6.00,1,42.37
+C02936,Control,Central,Older,0,0.00,0.00,0,0.0
+C02937,Control,Outer,New (30 days or less),3,161.06,18.00,2,31.27
+C02941,Control,Harbour,New (30 days or less),6,442.45,36.00,0,92.61
+C02942,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02943,Free delivery,Central,New (30 days or less),4,235.87,0.00,0,22.97
+C02944,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02945,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02946,Control,Central,Older,4,250.15,24.00,0,50.54
+C02948,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02951,Free delivery,Outer,Older,1,25.47,0.00,0,-2.63
+C02952,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02953,Control,Outer,Older,1,68.75,6.00,0,14.19
+C02954,Control,Harbour,Older,3,171.60,18.00,0,33.9
+C02957,Free delivery,Harbour,New (30 days or less),4,304.27,0.00,1,40.07
+C02959,Free delivery,Outer,Older,2,173.58,0.00,0,25.4
+C02960,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02962,Control,Harbour,New (30 days or less),2,120.75,12.00,0,24.19
+C02963,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02964,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02966,Free delivery,Central,New (30 days or less),2,114.34,0.00,0,10.59
+C02967,Control,Outer,New (30 days or less),1,93.07,6.00,0,20.27
+C02971,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02972,Control,Central,Older,0,0.00,0.00,0,0.0
+C02974,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02976,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C02977,Free delivery,Harbour,New (30 days or less),1,70.72,0.00,0,8.68
+C02978,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C02979,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C02981,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C02982,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C02983,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02985,Control,Central,Older,0,0.00,0.00,0,0.0
+C02986,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C02987,Control,Outer,Older,0,0.00,0.00,0,0.0
+C02991,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C02993,Free delivery,Harbour,Older,4,244.90,0.00,2,25.23
+C02996,Control,Harbour,New (30 days or less),8,528.64,48.00,1,108.16
+C02997,Free delivery,Central,New (30 days or less),2,121.55,0.00,0,12.39
+C02998,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03002,Control,Central,Older,3,187.02,18.00,0,37.75
+C03003,Free delivery,Harbour,Older,3,178.77,0.00,0,17.69
+C03004,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03008,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03009,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03010,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03011,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03013,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03015,Control,Outer,Older,2,158.12,12.00,1,33.53
+C03018,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03021,Free delivery,Harbour,Older,1,29.79,0.00,0,-1.55
+C03025,Control,Central,Older,0,0.00,0.00,0,0.0
+C03026,Control,Central,Older,0,0.00,0.00,0,0.0
+C03036,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03037,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03039,Control,Harbour,New (30 days or less),1,103.94,6.00,0,22.99
+C03040,Free delivery,Harbour,New (30 days or less),3,161.07,0.00,0,13.27
+C03041,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03042,Control,Outer,Older,1,32.85,6.00,1,5.21
+C03043,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03045,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03046,Control,Central,Older,0,0.00,0.00,0,0.0
+C03050,Free delivery,Harbour,Older,2,71.22,0.00,0,-0.2
+C03051,Free delivery,Central,Older,1,35.37,0.00,0,-0.16
+C03054,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03055,Free delivery,Harbour,New (30 days or less),3,363.00,0.00,0,63.75
+C03058,Free delivery,Outer,New (30 days or less),1,74.95,0.00,0,9.74
+C03059,Free delivery,Central,New (30 days or less),1,36.34,0.00,0,0.09
+C03062,Control,Harbour,Older,1,30.04,6.00,0,4.51
+C03064,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03065,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03067,Free delivery,Central,Older,1,62.53,0.00,0,6.63
+C03069,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03072,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03073,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03074,Control,Harbour,New (30 days or less),2,105.22,12.00,1,20.31
+C03077,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03078,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03079,Control,Harbour,Older,1,125.59,6.00,0,28.4
+C03080,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03081,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03082,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03085,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03086,Free delivery,Central,Older,1,56.05,0.00,0,5.01
+C03088,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03089,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03090,Control,Central,Older,0,0.00,0.00,0,0.0
+C03091,Free delivery,Harbour,Older,1,115.86,0.00,0,19.97
+C03093,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03094,Free delivery,Central,Older,1,91.40,0.00,1,13.85
+C03095,Free delivery,Harbour,Older,6,340.99,0.00,0,31.25
+C03097,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03099,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03103,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03104,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03106,Control,Central,Older,0,0.00,0.00,0,0.0
+C03107,Free delivery,Central,New (30 days or less),6,355.95,0.00,0,34.99
+C03108,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03111,Control,Central,Older,0,0.00,0.00,0,0.0
+C03112,Control,Central,Older,1,59.35,6.00,0,11.84
+C03114,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03115,Control,Harbour,New (30 days or less),7,534.47,42.00,3,112.62
+C03116,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03117,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03118,Free delivery,Harbour,Older,1,38.14,0.00,1,0.54
+C03120,Free delivery,Outer,Older,3,129.11,0.00,0,5.28
+C03124,Free delivery,Outer,Older,2,141.94,0.00,0,17.49
+C03125,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03127,Free delivery,Outer,Older,1,42.43,0.00,0,1.61
+C03128,Free delivery,Central,New (30 days or less),9,567.41,0.00,0,60.85
+C03130,Free delivery,Outer,Older,4,350.21,0.00,1,51.55
+C03131,Control,Harbour,Older,5,487.25,30.00,1,106.81
+C03132,Control,Central,Older,3,220.11,18.00,0,46.03
+C03135,Control,Outer,Older,1,65.00,6.00,1,13.25
+C03136,Control,Central,Older,0,0.00,0.00,0,0.0
+C03137,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03138,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03140,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03141,Control,Central,Older,0,0.00,0.00,0,0.0
+C03142,Control,Central,New (30 days or less),3,172.00,18.00,0,34.0
+C03143,Free delivery,Central,Older,2,159.39,0.00,0,21.85
+C03145,Control,Central,Older,7,632.81,42.00,1,137.2
+C03148,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03149,Free delivery,Harbour,New (30 days or less),1,52.23,0.00,0,4.06
+C03151,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03152,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03156,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03162,Control,Outer,Older,3,251.23,18.00,1,53.81
+C03165,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03167,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03169,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03170,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03173,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03174,Free delivery,Harbour,Older,4,219.52,0.00,1,18.88
+C03175,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03177,Free delivery,Harbour,New (30 days or less),2,222.60,0.00,0,37.65
+C03180,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03181,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03183,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03184,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03187,Control,Central,Older,0,0.00,0.00,0,0.0
+C03191,Free delivery,Harbour,Older,4,319.75,0.00,0,43.94
+C03192,Control,Central,Older,0,0.00,0.00,0,0.0
+C03193,Control,Central,Older,0,0.00,0.00,0,0.0
+C03194,Control,Central,Older,0,0.00,0.00,0,0.0
+C03196,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03197,Free delivery,Central,Older,1,83.95,0.00,0,11.99
+C03198,Free delivery,Outer,Older,2,102.58,0.00,0,7.65
+C03199,Free delivery,Outer,Older,1,51.82,0.00,0,3.96
+C03201,Control,Central,Older,0,0.00,0.00,0,0.0
+C03203,Free delivery,Outer,Older,1,42.51,0.00,1,1.63
+C03204,Control,Harbour,Older,1,60.77,6.00,0,12.19
+C03205,Control,Harbour,New (30 days or less),1,46.56,6.00,0,8.64
+C03206,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03207,Control,Central,Older,0,0.00,0.00,0,0.0
+C03209,Free delivery,Harbour,Older,3,207.02,0.00,0,24.76
+C03210,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03211,Free delivery,Outer,Older,2,113.76,0.00,0,10.44
+C03214,Control,Central,New (30 days or less),3,205.28,18.00,0,42.32
+C03215,Free delivery,Outer,Older,1,104.70,0.00,0,17.18
+C03217,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03220,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03221,Free delivery,Central,Older,1,41.20,0.00,0,1.3
+C03222,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03223,Control,Harbour,Older,1,36.93,6.00,0,6.23
+C03224,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03225,Control,Outer,Older,1,70.32,6.00,0,14.58
+C03226,Control,Harbour,Older,1,79.77,6.00,0,16.94
+C03227,Control,Outer,Older,2,99.52,12.00,1,18.88
+C03228,Control,Central,Older,0,0.00,0.00,0,0.0
+C03229,Control,Central,Older,0,0.00,0.00,0,0.0
+C03230,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03231,Control,Outer,New (30 days or less),1,87.02,6.00,1,18.76
+C03233,Free delivery,Harbour,Older,1,70.41,0.00,0,8.6
+C03234,Free delivery,Harbour,New (30 days or less),1,39.71,0.00,0,0.93
+C03236,Free delivery,Central,New (30 days or less),1,65.53,0.00,0,7.38
+C03239,Control,Central,Older,3,185.36,18.00,0,37.34
+C03240,Free delivery,Outer,New (30 days or less),1,39.86,0.00,1,0.96
+C03241,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03242,Free delivery,Central,Older,1,53.79,0.00,0,4.45
+C03243,Free delivery,Central,Older,4,224.40,0.00,1,20.1
+C03244,Control,Outer,Older,2,155.29,12.00,0,32.82
+C03245,Free delivery,Outer,New (30 days or less),4,225.83,0.00,1,20.46
+C03246,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03247,Free delivery,Central,New (30 days or less),8,540.99,0.00,1,63.25
+C03249,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03250,Free delivery,Harbour,New (30 days or less),1,43.96,0.00,0,1.99
+C03251,Free delivery,Harbour,Older,2,107.58,0.00,0,8.9
+C03254,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03255,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03256,Free delivery,Harbour,Older,2,89.61,0.00,0,4.4
+C03257,Free delivery,Outer,Older,2,187.04,0.00,0,28.76
+C03259,Control,Central,Older,0,0.00,0.00,0,0.0
+C03260,Free delivery,Central,Older,4,330.36,0.00,0,46.59
+C03261,Free delivery,Outer,Older,1,80.30,0.00,1,11.08
+C03266,Control,Central,Older,0,0.00,0.00,0,0.0
+C03267,Control,Central,Older,1,101.42,6.00,0,22.36
+C03269,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03271,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03272,Control,Central,Older,0,0.00,0.00,0,0.0
+C03274,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03275,Control,Harbour,Older,1,96.95,6.00,0,21.24
+C03276,Free delivery,Central,Older,2,73.09,0.00,0,0.27
+C03278,Control,Central,Older,0,0.00,0.00,0,0.0
+C03279,Control,Harbour,New (30 days or less),5,367.09,30.00,1,76.77
+C03280,Free delivery,Central,Older,1,79.95,0.00,0,10.99
+C03282,Control,Central,Older,0,0.00,0.00,0,0.0
+C03284,Free delivery,Central,New (30 days or less),4,299.13,0.00,1,38.78
+C03286,Free delivery,Outer,New (30 days or less),2,138.25,0.00,0,16.56
+C03287,Free delivery,Outer,Older,3,131.66,0.00,1,5.91
+C03288,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03289,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03290,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03292,Control,Harbour,Older,1,66.93,6.00,0,13.73
+C03293,Control,Harbour,Older,1,59.60,6.00,0,11.9
+C03294,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03295,Free delivery,Harbour,Older,1,95.64,0.00,0,14.91
+C03296,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03298,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03300,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03301,Free delivery,Outer,Older,2,102.51,0.00,1,7.63
+C03302,Control,Central,Older,1,26.59,6.00,0,3.65
+C03304,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03306,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03309,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03310,Free delivery,Harbour,Older,4,274.69,0.00,0,32.67
+C03311,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03312,Free delivery,Central,Older,4,311.97,0.00,1,41.99
+C03316,Free delivery,Harbour,New (30 days or less),2,89.38,0.00,0,4.34
+C03317,Control,Harbour,Older,1,57.17,6.00,0,11.29
+C03318,Free delivery,Outer,New (30 days or less),6,304.27,0.00,2,22.07
+C03319,Free delivery,Harbour,New (30 days or less),1,94.50,0.00,0,14.63
+C03322,Free delivery,Central,New (30 days or less),6,477.80,0.00,1,65.45
+C03323,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03330,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03331,Free delivery,Central,New (30 days or less),3,209.56,0.00,0,25.39
+C03332,Free delivery,Outer,New (30 days or less),4,301.99,0.00,1,39.5
+C03335,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03339,Control,Harbour,Older,2,76.66,12.00,0,13.17
+C03342,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03343,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03345,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03346,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03347,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03348,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03351,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03353,Free delivery,Central,New (30 days or less),1,62.93,0.00,1,6.73
+C03354,Free delivery,Outer,New (30 days or less),4,215.15,0.00,2,17.79
+C03355,Control,Central,Older,0,0.00,0.00,0,0.0
+C03359,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03361,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03363,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03364,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03366,Control,Central,Older,0,0.00,0.00,0,0.0
+C03367,Control,Central,Older,2,98.42,12.00,0,18.61
+C03369,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03370,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03373,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03374,Control,Harbour,Older,5,303.71,30.00,0,60.93
+C03375,Free delivery,Harbour,Older,1,72.73,0.00,0,9.18
+C03377,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03378,Free delivery,Central,Older,2,95.03,0.00,1,5.76
+C03379,Free delivery,Outer,Older,1,88.35,0.00,0,13.09
+C03382,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03383,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03385,Free delivery,Central,Older,1,56.56,0.00,1,5.14
+C03387,Control,Central,Older,0,0.00,0.00,0,0.0
+C03388,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03389,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03392,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03393,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03396,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03398,Free delivery,Central,Older,1,49.09,0.00,1,3.27
+C03399,Control,Harbour,Older,2,163.60,12.00,0,34.9
+C03405,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03407,Control,Central,Older,0,0.00,0.00,0,0.0
+C03409,Control,Harbour,Older,2,162.93,12.00,0,34.73
+C03412,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03414,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03415,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03416,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03418,Free delivery,Harbour,Older,1,46.19,0.00,0,2.55
+C03420,Control,Harbour,Older,2,188.06,12.00,0,41.02
+C03422,Control,Central,Older,0,0.00,0.00,0,0.0
+C03423,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03424,Control,Outer,Older,3,243.46,18.00,1,51.87
+C03426,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03427,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03428,Free delivery,Central,Older,1,128.33,0.00,0,23.08
+C03429,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03430,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03434,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03437,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03438,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03440,Free delivery,Central,Older,1,70.63,0.00,0,8.66
+C03441,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03443,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03444,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03446,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03447,Free delivery,Central,New (30 days or less),1,257.86,0.00,0,55.47
+C03449,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03451,Free delivery,Harbour,Older,2,180.99,0.00,1,27.25
+C03453,Free delivery,Outer,Older,2,134.68,0.00,1,15.67
+C03457,Free delivery,Harbour,Older,1,43.83,0.00,0,1.96
+C03460,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03462,Control,Central,Older,1,66.37,6.00,0,13.59
+C03464,Control,Harbour,Older,1,75.36,6.00,1,15.84
+C03465,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03466,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03468,Control,Harbour,Older,2,81.24,12.00,0,14.31
+C03469,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03474,Free delivery,Harbour,Older,3,155.47,0.00,1,11.87
+C03478,Control,Harbour,New (30 days or less),1,82.89,6.00,0,17.72
+C03480,Free delivery,Central,Older,2,147.35,0.00,0,18.84
+C03481,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03482,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03483,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03484,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03485,Free delivery,Central,Older,2,118.33,0.00,0,11.58
+C03486,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03487,Free delivery,Outer,New (30 days or less),5,293.23,0.00,1,28.31
+C03490,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03491,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03495,Control,Harbour,Older,2,98.33,12.00,0,18.58
+C03497,Free delivery,Harbour,Older,1,134.74,0.00,0,24.69
+C03499,Free delivery,Outer,Older,7,482.32,0.00,2,57.58
+C03501,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03502,Control,Harbour,Older,1,80.37,6.00,0,17.09
+C03503,Control,Central,Older,0,0.00,0.00,0,0.0
+C03504,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03505,Control,Outer,Older,4,208.34,24.00,0,40.09
+C03506,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03507,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03508,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03509,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03512,Free delivery,Harbour,New (30 days or less),5,278.35,0.00,0,24.59
+C03513,Control,Central,Older,2,135.52,12.00,1,27.88
+C03515,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03516,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03517,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03518,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03520,Control,Central,Older,3,195.13,18.00,0,39.78
+C03522,Control,Outer,Older,4,332.18,24.00,1,71.05
+C03524,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03525,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03526,Free delivery,Harbour,New (30 days or less),3,179.65,0.00,1,17.91
+C03528,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03531,Free delivery,Harbour,Older,6,389.92,0.00,0,43.48
+C03532,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03533,Free delivery,Central,Older,4,349.33,0.00,1,51.33
+C03536,Control,Central,Older,0,0.00,0.00,0,0.0
+C03538,Control,Harbour,New (30 days or less),1,55.22,6.00,0,10.81
+C03540,Control,Central,New (30 days or less),1,29.31,6.00,0,4.33
+C03541,Control,Harbour,New (30 days or less),1,86.35,6.00,0,18.59
+C03543,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03544,Control,Outer,Older,1,29.25,6.00,0,4.31
+C03545,Control,Central,Older,1,43.14,6.00,0,7.79
+C03547,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03548,Control,Outer,Older,5,547.72,30.00,2,121.93
+C03552,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03554,Control,Central,Older,0,0.00,0.00,0,0.0
+C03556,Free delivery,Outer,Older,2,111.96,0.00,0,9.99
+C03557,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03559,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03561,Control,Central,Older,1,120.39,6.00,0,27.1
+C03562,Control,Central,Older,0,0.00,0.00,0,0.0
+C03563,Control,Central,Older,0,0.00,0.00,0,0.0
+C03565,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03570,Control,Harbour,New (30 days or less),1,202.17,6.00,0,47.54
+C03571,Control,Harbour,Older,1,35.99,6.00,0,6.0
+C03572,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03573,Free delivery,Central,Older,3,153.70,0.00,0,11.42
+C03576,Control,Central,Older,0,0.00,0.00,0,0.0
+C03577,Control,Central,Older,0,0.00,0.00,0,0.0
+C03582,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03583,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03584,Free delivery,Central,Older,3,174.60,0.00,1,16.65
+C03585,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03587,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03589,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03590,Free delivery,Harbour,New (30 days or less),3,307.09,0.00,1,49.77
+C03591,Control,Outer,Older,4,279.36,24.00,1,57.84
+C03592,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03593,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03595,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03596,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03597,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03598,Control,Harbour,Older,1,69.46,6.00,0,14.36
+C03600,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03601,Control,Harbour,New (30 days or less),4,348.56,24.00,0,75.14
+C03602,Control,Central,Older,1,91.21,6.00,0,19.8
+C03604,Control,Harbour,Older,1,24.79,6.00,0,3.2
+C03607,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03608,Control,Central,New (30 days or less),5,366.90,30.00,0,76.72
+C03609,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03611,Control,Outer,New (30 days or less),1,46.60,6.00,0,8.65
+C03613,Control,Harbour,Older,3,141.25,18.00,2,26.31
+C03614,Free delivery,Harbour,Older,1,26.59,0.00,0,-2.35
+C03615,Control,Central,Older,1,48.19,6.00,0,9.05
+C03616,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03617,Control,Central,Older,0,0.00,0.00,0,0.0
+C03620,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03621,Control,Central,Older,0,0.00,0.00,0,0.0
+C03622,Control,Harbour,Older,2,95.83,12.00,0,17.96
+C03624,Free delivery,Harbour,Older,3,227.86,0.00,0,29.97
+C03625,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03626,Control,Central,Older,0,0.00,0.00,0,0.0
+C03628,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03631,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03633,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03634,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03637,Free delivery,Central,Older,1,30.16,0.00,0,-1.46
+C03638,Control,Central,Older,0,0.00,0.00,0,0.0
+C03639,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03641,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03643,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03644,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03645,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03646,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03647,Free delivery,Central,Older,5,333.95,0.00,0,38.49
+C03648,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03650,Free delivery,Outer,Older,4,321.64,0.00,0,44.41
+C03652,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03653,Control,Harbour,Older,5,319.96,30.00,2,64.99
+C03655,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03658,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03659,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03660,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03661,Free delivery,Harbour,Older,1,96.78,0.00,0,15.2
+C03663,Free delivery,Harbour,Older,1,22.47,0.00,0,-3.38
+C03664,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03665,Control,Central,Older,1,201.70,6.00,0,47.43
+C03667,Control,Outer,New (30 days or less),1,34.74,6.00,0,5.69
+C03668,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03671,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03673,Free delivery,Harbour,New (30 days or less),2,136.84,0.00,0,16.21
+C03675,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03677,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03678,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03679,Control,Outer,Older,2,72.77,12.00,2,12.19
+C03681,Free delivery,Outer,Older,8,534.27,0.00,0,61.57
+C03683,Free delivery,Harbour,New (30 days or less),2,179.19,0.00,0,26.8
+C03689,Free delivery,Outer,Older,1,70.37,0.00,0,8.59
+C03690,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03691,Free delivery,Outer,Older,3,140.34,0.00,1,8.09
+C03692,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03693,Control,Outer,New (30 days or less),8,684.37,48.00,3,147.09
+C03695,Control,Harbour,Older,2,126.05,12.00,0,25.51
+C03697,Control,Harbour,Older,12,836.45,72.00,2,173.11
+C03698,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03699,Control,Central,Older,0,0.00,0.00,0,0.0
+C03703,Free delivery,Central,Older,4,342.46,0.00,1,49.61
+C03704,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03706,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03708,Control,Central,Older,2,162.07,12.00,0,34.52
+C03709,Control,Harbour,Older,4,270.24,24.00,0,55.56
+C03711,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03713,Free delivery,Harbour,Older,7,372.71,0.00,0,30.18
+C03714,Free delivery,Outer,Older,4,147.62,0.00,1,0.91
+C03715,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03716,Control,Harbour,Older,2,95.56,12.00,0,17.89
+C03717,Control,Outer,Older,1,93.95,6.00,0,20.49
+C03718,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03720,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03721,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03722,Free delivery,Harbour,Older,1,159.64,0.00,0,30.91
+C03723,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03724,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03725,Control,Harbour,New (30 days or less),3,250.22,18.00,0,53.56
+C03728,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03730,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03732,Control,Outer,Older,4,318.28,24.00,0,67.57
+C03733,Free delivery,Harbour,Older,12,709.31,0.00,0,69.33
+C03735,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03738,Free delivery,Outer,New (30 days or less),3,188.40,0.00,0,20.1
+C03739,Control,Central,Older,0,0.00,0.00,0,0.0
+C03742,Control,Central,Older,0,0.00,0.00,0,0.0
+C03743,Control,Central,New (30 days or less),5,261.84,30.00,0,50.46
+C03745,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03747,Control,Harbour,New (30 days or less),2,156.77,12.00,0,33.19
+C03748,Free delivery,Outer,Older,4,180.25,0.00,0,9.06
+C03751,Control,Harbour,Older,2,59.87,12.00,0,8.97
+C03752,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03759,Control,Central,Older,0,0.00,0.00,0,0.0
+C03760,Free delivery,Harbour,Older,2,84.14,0.00,0,3.04
+C03761,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03763,Control,Central,Older,2,81.22,12.00,0,14.31
+C03764,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03767,Control,Harbour,Older,2,149.00,12.00,0,31.25
+C03768,Free delivery,Harbour,Older,1,69.30,0.00,0,8.32
+C03769,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03771,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03774,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03775,Control,Harbour,New (30 days or less),1,129.07,6.00,0,29.27
+C03777,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03778,Free delivery,Harbour,New (30 days or less),6,581.90,0.00,2,91.48
+C03780,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03781,Control,Central,Older,2,98.32,12.00,0,18.58
+C03789,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03790,Free delivery,Harbour,Older,1,49.00,0.00,0,3.25
+C03793,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03794,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03795,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03796,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03797,Free delivery,Central,Older,1,41.64,0.00,1,1.41
+C03798,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03801,Control,Central,Older,3,270.90,18.00,1,58.72
+C03802,Free delivery,Outer,Older,7,573.92,0.00,2,80.48
+C03803,Control,Outer,Older,4,204.29,24.00,2,39.07
+C03805,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03807,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03808,Free delivery,Central,Older,2,118.86,0.00,0,11.72
+C03809,Free delivery,Central,Older,1,114.89,0.00,1,19.72
+C03810,Free delivery,Outer,Older,1,33.21,0.00,1,-0.7
+C03811,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03812,Free delivery,Harbour,Older,5,334.87,0.00,2,38.72
+C03813,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03815,Free delivery,Central,Older,1,151.51,0.00,0,28.88
+C03817,Free delivery,Outer,Older,2,107.39,0.00,0,8.85
+C03820,Control,Central,New (30 days or less),1,32.16,6.00,0,5.04
+C03821,Control,Harbour,Older,1,82.10,6.00,0,17.52
+C03822,Control,Harbour,Older,1,79.16,6.00,0,16.79
+C03823,Free delivery,Central,New (30 days or less),7,454.70,0.00,0,50.68
+C03824,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03825,Control,Outer,Older,5,423.65,30.00,3,90.91
+C03829,Free delivery,Harbour,Older,1,44.26,0.00,0,2.06
+C03830,Control,Central,Older,3,312.34,18.00,0,69.08
+C03833,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03836,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03840,Control,Harbour,Older,1,99.38,6.00,0,21.85
+C03842,Free delivery,Central,Older,1,28.11,0.00,1,-1.97
+C03844,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03847,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03851,Free delivery,Harbour,Older,1,62.08,0.00,0,6.52
+C03853,Free delivery,Harbour,New (30 days or less),1,78.77,0.00,0,10.69
+C03854,Control,Harbour,Older,2,154.15,12.00,0,32.54
+C03857,Control,Central,Older,0,0.00,0.00,0,0.0
+C03858,Free delivery,Harbour,Older,4,193.51,0.00,1,12.38
+C03861,Control,Central,Older,0,0.00,0.00,0,0.0
+C03862,Free delivery,Outer,Older,1,40.89,0.00,0,1.22
+C03863,Free delivery,Central,Older,5,223.25,0.00,0,10.81
+C03864,Free delivery,Central,Older,3,247.29,0.00,0,34.82
+C03865,Control,Central,Older,0,0.00,0.00,0,0.0
+C03868,Control,Outer,New (30 days or less),1,113.02,6.00,1,25.25
+C03869,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03870,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C03871,Free delivery,Harbour,Older,2,110.24,0.00,1,9.56
+C03874,Free delivery,Central,New (30 days or less),7,421.25,0.00,0,42.31
+C03876,Control,Central,Older,0,0.00,0.00,0,0.0
+C03881,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03883,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03884,Control,Harbour,Older,2,157.52,12.00,0,33.38
+C03885,Free delivery,Outer,New (30 days or less),1,79.03,0.00,0,10.76
+C03886,Control,Central,New (30 days or less),3,185.22,18.00,0,37.31
+C03887,Free delivery,Harbour,Older,3,223.79,0.00,0,28.95
+C03888,Control,Central,New (30 days or less),3,142.28,18.00,1,26.57
+C03890,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03891,Free delivery,Harbour,Older,4,252.44,0.00,1,27.11
+C03892,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03896,Free delivery,Harbour,Older,1,105.61,0.00,0,17.4
+C03897,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03898,Free delivery,Outer,Older,2,109.35,0.00,1,9.34
+C03899,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03900,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03901,Free delivery,Outer,Older,1,31.36,0.00,0,-1.16
+C03903,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03904,Control,Harbour,Older,5,374.00,30.00,0,78.5
+C03907,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03908,Control,Outer,Older,4,385.68,24.00,3,84.42
+C03912,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03913,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03915,Control,Central,Older,0,0.00,0.00,0,0.0
+C03916,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C03920,Control,Central,Older,3,161.23,18.00,1,31.31
+C03923,Free delivery,Outer,Older,1,113.91,0.00,0,19.48
+C03924,Control,Outer,Older,1,75.50,6.00,0,15.88
+C03925,Free delivery,Central,Older,3,209.51,0.00,1,25.38
+C03926,Free delivery,Outer,New (30 days or less),1,29.73,0.00,0,-1.57
+C03927,Control,Central,Older,1,35.94,6.00,0,5.99
+C03928,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03929,Control,Central,Older,0,0.00,0.00,0,0.0
+C03930,Free delivery,Outer,Older,5,471.02,0.00,4,72.76
+C03931,Free delivery,Harbour,Older,6,481.91,0.00,1,66.48
+C03932,Free delivery,Outer,Older,5,379.47,0.00,0,49.87
+C03935,Control,Central,Older,1,30.37,6.00,0,4.59
+C03936,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03937,Control,Central,Older,0,0.00,0.00,0,0.0
+C03939,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03942,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03943,Control,Central,Older,0,0.00,0.00,0,0.0
+C03944,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03945,Control,Central,Older,0,0.00,0.00,0,0.0
+C03946,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03947,Control,Central,Older,0,0.00,0.00,0,0.0
+C03948,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C03950,Free delivery,Central,Older,2,166.58,0.00,0,23.65
+C03953,Control,Harbour,Older,2,203.88,12.00,1,44.97
+C03954,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03957,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C03959,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03961,Control,Outer,Older,0,0.00,0.00,0,0.0
+C03963,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03964,Free delivery,Central,New (30 days or less),4,215.55,0.00,0,17.89
+C03965,Control,Outer,Older,1,128.55,6.00,0,29.14
+C03969,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03970,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C03972,Free delivery,Harbour,New (30 days or less),3,171.20,0.00,0,15.8
+C03973,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03974,Free delivery,Harbour,Older,2,103.94,0.00,1,7.99
+C03975,Control,Central,New (30 days or less),1,42.34,6.00,0,7.59
+C03976,Free delivery,Outer,Older,1,46.31,0.00,0,2.58
+C03977,Control,Central,New (30 days or less),3,221.17,18.00,0,46.29
+C03978,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03979,Control,Central,Older,0,0.00,0.00,0,0.0
+C03980,Control,Central,Older,0,0.00,0.00,0,0.0
+C03981,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C03982,Control,Central,Older,2,154.91,12.00,1,32.73
+C03989,Free delivery,Harbour,New (30 days or less),3,193.20,0.00,0,21.3
+C03990,Control,Central,Older,2,162.25,12.00,0,34.56
+C03991,Control,Harbour,Older,1,38.52,6.00,0,6.63
+C03993,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C03995,Free delivery,Harbour,Older,1,72.11,0.00,0,9.03
+C03999,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04000,Control,Outer,Older,1,39.46,6.00,0,6.87
+C04001,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04002,Free delivery,Harbour,Older,3,188.44,0.00,0,20.11
+C04004,Free delivery,Harbour,New (30 days or less),2,171.03,0.00,0,24.76
+C04008,Control,Outer,Older,1,60.09,6.00,0,12.02
+C04009,Free delivery,Outer,Older,3,187.70,0.00,0,19.92
+C04012,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04014,Free delivery,Harbour,Older,1,99.64,0.00,1,15.91
+C04015,Control,Outer,New (30 days or less),1,107.67,6.00,0,23.92
+C04016,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04017,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04019,Control,Harbour,Older,5,347.11,30.00,0,71.78
+C04021,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04023,Free delivery,Central,New (30 days or less),12,899.40,0.00,3,116.85
+C04024,Control,Harbour,Older,1,47.77,6.00,1,8.94
+C04025,Free delivery,Harbour,Older,1,47.60,0.00,0,2.9
+C04026,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04027,Control,Central,Older,0,0.00,0.00,0,0.0
+C04028,Control,Central,Older,0,0.00,0.00,0,0.0
+C04029,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04030,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04033,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04034,Control,Central,Older,2,109.28,12.00,0,21.32
+C04036,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04037,Control,Central,Older,1,29.26,6.00,1,4.32
+C04041,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04045,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04048,Free delivery,Central,Older,3,173.90,0.00,0,16.48
+C04050,Free delivery,Outer,Older,3,246.55,0.00,1,34.64
+C04051,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04052,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04053,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04054,Control,Outer,Older,10,782.66,60.00,2,165.67
+C04055,Control,Central,Older,0,0.00,0.00,0,0.0
+C04058,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04059,Free delivery,Outer,Older,1,28.43,0.00,0,-1.89
+C04060,Control,Central,Older,0,0.00,0.00,0,0.0
+C04061,Control,Harbour,New (30 days or less),3,128.25,18.00,0,23.06
+C04062,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04063,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04065,Free delivery,Outer,New (30 days or less),5,262.27,0.00,1,20.57
+C04066,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04067,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04069,Control,Harbour,Older,2,132.72,12.00,0,27.18
+C04070,Control,Central,Older,0,0.00,0.00,0,0.0
+C04073,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04074,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04075,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04076,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04077,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04078,Control,Central,Older,0,0.00,0.00,0,0.0
+C04079,Control,Central,Older,0,0.00,0.00,0,0.0
+C04080,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04081,Free delivery,Central,Older,1,52.88,0.00,0,4.22
+C04084,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04085,Free delivery,Central,New (30 days or less),2,210.39,0.00,0,34.6
+C04086,Control,Central,Older,0,0.00,0.00,0,0.0
+C04088,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04089,Control,Outer,Older,7,474.14,42.00,2,97.54
+C04091,Control,Outer,New (30 days or less),4,286.48,24.00,0,59.62
+C04092,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04093,Control,Harbour,New (30 days or less),1,21.09,6.00,0,2.27
+C04094,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04095,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04097,Control,Central,Older,1,35.03,6.00,0,5.76
+C04098,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04099,Free delivery,Central,New (30 days or less),4,188.54,0.00,1,11.13
+C04100,Control,Central,Older,1,46.32,6.00,0,8.58
+C04101,Free delivery,Central,Older,2,119.28,0.00,0,11.82
+C04102,Free delivery,Harbour,New (30 days or less),1,43.53,0.00,0,1.88
+C04104,Free delivery,Outer,Older,1,31.34,0.00,1,-1.17
+C04105,Free delivery,Central,Older,1,69.52,0.00,0,8.38
+C04106,Free delivery,Outer,Older,1,59.41,0.00,0,5.85
+C04107,Control,Central,Older,2,125.89,12.00,1,25.47
+C04110,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04111,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04112,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04115,Control,Central,Older,2,135.46,12.00,0,27.87
+C04117,Control,Central,New (30 days or less),1,155.34,6.00,0,35.84
+C04120,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04123,Control,Central,Older,1,31.07,6.00,0,4.77
+C04125,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04128,Control,Central,Older,2,247.22,12.00,0,55.81
+C04129,Control,Central,Older,0,0.00,0.00,0,0.0
+C04131,Free delivery,Central,New (30 days or less),3,159.01,0.00,0,12.75
+C04135,Control,Central,Older,1,64.05,6.00,0,13.01
+C04137,Free delivery,Outer,Older,1,54.17,0.00,0,4.54
+C04139,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04140,Control,Central,Older,0,0.00,0.00,0,0.0
+C04142,Control,Central,Older,1,74.53,6.00,0,15.63
+C04145,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04146,Control,Central,Older,2,97.18,12.00,1,18.3
+C04148,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04149,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04151,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04153,Free delivery,Central,Older,1,131.68,0.00,0,23.92
+C04154,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04155,Free delivery,Central,Older,3,183.98,0.00,1,18.99
+C04157,Control,Outer,Older,1,43.12,6.00,0,7.78
+C04158,Control,Central,New (30 days or less),1,44.27,6.00,0,8.07
+C04159,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04161,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04162,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04165,Free delivery,Central,Older,1,84.91,0.00,0,12.23
+C04166,Free delivery,Central,New (30 days or less),2,107.42,0.00,1,8.86
+C04167,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04173,Free delivery,Outer,Older,2,76.85,0.00,0,1.21
+C04174,Free delivery,Central,Older,1,84.76,0.00,0,12.19
+C04176,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04177,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04179,Free delivery,Central,Older,1,68.03,0.00,0,8.01
+C04180,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04182,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04185,Control,Central,Older,0,0.00,0.00,0,0.0
+C04186,Control,Outer,Older,3,238.40,18.00,1,50.6
+C04189,Control,Central,Older,2,81.17,12.00,0,14.29
+C04191,Free delivery,Harbour,Older,2,67.32,0.00,1,-1.17
+C04192,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04195,Control,Central,Older,1,27.40,6.00,0,3.85
+C04201,Control,Harbour,Older,1,64.45,6.00,0,13.11
+C04202,Control,Harbour,Older,3,147.51,18.00,0,27.88
+C04206,Control,Outer,Older,1,97.17,6.00,0,21.29
+C04207,Free delivery,Outer,Older,7,529.90,0.00,0,69.47
+C04208,Free delivery,Central,Older,1,75.40,0.00,0,9.85
+C04211,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04212,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04214,Control,Outer,Older,3,227.69,18.00,2,47.92
+C04215,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04216,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04217,Control,Outer,Older,1,58.28,6.00,1,11.57
+C04218,Free delivery,Central,Older,4,264.75,0.00,0,30.19
+C04220,Free delivery,Harbour,Older,2,92.34,0.00,0,5.09
+C04226,Control,Harbour,Older,1,50.59,6.00,0,9.65
+C04229,Control,Harbour,Older,2,147.78,12.00,1,30.95
+C04232,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04234,Control,Central,Older,7,528.70,42.00,1,111.18
+C04237,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04241,Control,Central,Older,0,0.00,0.00,0,0.0
+C04242,Free delivery,Outer,Older,2,113.68,0.00,0,10.42
+C04246,Free delivery,Central,New (30 days or less),1,15.31,0.00,0,-5.17
+C04247,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04251,Control,Central,Older,1,148.16,6.00,0,34.04
+C04252,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04255,Control,Central,Older,0,0.00,0.00,0,0.0
+C04256,Control,Central,Older,1,68.00,6.00,0,14.0
+C04259,Control,Outer,Older,1,42.75,6.00,0,7.69
+C04260,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04261,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04264,Free delivery,Outer,New (30 days or less),1,60.63,0.00,0,6.16
+C04267,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04268,Free delivery,Harbour,Older,3,149.86,0.00,0,10.47
+C04269,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04270,Control,Central,Older,1,76.91,6.00,0,16.23
+C04271,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04272,Free delivery,Outer,Older,1,31.16,0.00,1,-1.21
+C04273,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04274,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04275,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04277,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04278,Control,Harbour,Older,1,57.98,6.00,0,11.49
+C04279,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04280,Control,Harbour,Older,2,238.54,12.00,0,53.63
+C04281,Control,Central,Older,2,140.49,12.00,0,29.12
+C04285,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04286,Control,Central,Older,0,0.00,0.00,0,0.0
+C04288,Control,Outer,Older,1,60.27,6.00,1,12.07
+C04291,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04292,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04298,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04300,Control,Central,New (30 days or less),6,455.73,36.00,1,95.93
+C04302,Control,Central,Older,0,0.00,0.00,0,0.0
+C04303,Control,Central,Older,1,36.18,6.00,0,6.05
+C04305,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04306,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04307,Control,Central,Older,0,0.00,0.00,0,0.0
+C04308,Free delivery,Central,New (30 days or less),4,411.62,0.00,0,66.91
+C04309,Free delivery,Outer,Older,1,65.44,0.00,1,7.36
+C04316,Control,Central,Older,0,0.00,0.00,0,0.0
+C04317,Free delivery,Central,Older,1,22.46,0.00,0,-3.39
+C04318,Free delivery,Harbour,New (30 days or less),5,326.43,0.00,1,36.61
+C04319,Free delivery,Central,New (30 days or less),3,158.60,0.00,0,12.65
+C04320,Control,Harbour,Older,2,101.27,12.00,0,19.32
+C04321,Free delivery,Central,New (30 days or less),1,36.79,0.00,0,0.2
+C04322,Control,Central,Older,6,427.44,36.00,0,88.86
+C04323,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04327,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04328,Control,Central,Older,0,0.00,0.00,0,0.0
+C04329,Free delivery,Outer,Older,2,150.67,0.00,0,19.67
+C04331,Free delivery,Outer,Older,1,34.44,0.00,0,-0.39
+C04332,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04333,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04334,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04335,Free delivery,Outer,Older,7,618.21,0.00,2,91.55
+C04336,Free delivery,Harbour,Older,2,96.41,0.00,0,6.1
+C04337,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04338,Control,Central,Older,0,0.00,0.00,0,0.0
+C04339,Control,Central,Older,0,0.00,0.00,0,0.0
+C04340,Free delivery,Harbour,Older,3,99.90,0.00,0,-2.02
+C04342,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04343,Control,Harbour,Older,1,51.91,6.00,0,9.98
+C04344,Control,Outer,New (30 days or less),1,56.94,6.00,0,11.24
+C04345,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04346,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04347,Free delivery,Harbour,New (30 days or less),4,143.51,0.00,1,-0.12
+C04348,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04349,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04352,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04355,Free delivery,Outer,New (30 days or less),1,20.97,0.00,1,-3.76
+C04356,Control,Harbour,Older,5,254.99,30.00,0,48.75
+C04359,Control,Central,Older,3,164.28,18.00,0,32.07
+C04360,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04361,Control,Harbour,New (30 days or less),1,42.39,6.00,0,7.6
+C04362,Control,Central,New (30 days or less),2,108.54,12.00,0,21.14
+C04363,Control,Harbour,Older,3,134.60,18.00,0,24.65
+C04364,Free delivery,Central,Older,3,219.18,0.00,0,27.8
+C04365,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04366,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04367,Free delivery,Harbour,Older,3,206.42,0.00,1,24.6
+C04368,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04370,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04371,Control,Central,Older,1,68.13,6.00,0,14.03
+C04372,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04374,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04375,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04377,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04378,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04379,Free delivery,Outer,Older,6,338.96,0.00,2,30.74
+C04381,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04382,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04383,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04385,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04386,Free delivery,Outer,New (30 days or less),1,41.08,0.00,0,1.27
+C04387,Control,Central,Older,0,0.00,0.00,0,0.0
+C04391,Free delivery,Central,New (30 days or less),3,479.54,0.00,0,92.89
+C04393,Control,Central,Older,1,41.69,6.00,0,7.42
+C04394,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04398,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04400,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04401,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04402,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04403,Free delivery,Harbour,Older,2,98.24,0.00,0,6.56
+C04404,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04405,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04406,Control,Harbour,Older,1,65.26,6.00,0,13.32
+C04408,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04414,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04415,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04417,Free delivery,Central,Older,3,289.50,0.00,0,45.38
+C04418,Free delivery,Central,Older,6,337.28,0.00,1,30.32
+C04419,Free delivery,Outer,Older,2,118.23,0.00,0,11.56
+C04420,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04422,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04423,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04424,Control,Outer,New (30 days or less),1,112.07,6.00,0,25.02
+C04425,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04427,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04429,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04431,Free delivery,Outer,Older,1,24.40,0.00,1,-2.9
+C04432,Free delivery,Harbour,Older,1,45.54,0.00,0,2.38
+C04433,Free delivery,Harbour,New (30 days or less),6,379.54,0.00,0,40.89
+C04434,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04437,Free delivery,Central,New (30 days or less),3,102.89,0.00,1,-1.28
+C04438,Free delivery,Harbour,Older,1,26.71,0.00,0,-2.32
+C04446,Control,Outer,Older,1,131.03,6.00,1,29.76
+C04448,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04450,Control,Harbour,Older,1,81.15,6.00,0,17.29
+C04451,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04452,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04459,Free delivery,Harbour,Older,1,35.38,0.00,0,-0.15
+C04462,Free delivery,Central,Older,2,127.39,0.00,1,13.85
+C04463,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04464,Free delivery,Central,Older,2,58.59,0.00,0,-3.35
+C04467,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04469,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04471,Control,Central,Older,2,160.36,12.00,0,34.09
+C04472,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04475,Control,Outer,Older,4,302.27,24.00,0,63.57
+C04476,Free delivery,Harbour,New (30 days or less),2,168.06,0.00,0,24.02
+C04477,Control,Central,New (30 days or less),5,441.70,30.00,0,95.43
+C04479,Control,Harbour,Older,1,75.31,6.00,0,15.83
+C04480,Control,Harbour,Older,2,161.78,12.00,1,34.45
+C04481,Free delivery,Harbour,New (30 days or less),14,896.03,0.00,2,98.01
+C04484,Control,Central,Older,0,0.00,0.00,0,0.0
+C04485,Free delivery,Harbour,Older,4,235.15,0.00,0,22.79
+C04486,Control,Harbour,Older,2,93.26,12.00,0,17.31
+C04488,Free delivery,Central,Older,4,286.43,0.00,1,35.61
+C04490,Free delivery,Central,New (30 days or less),3,342.53,0.00,0,58.63
+C04492,Control,Central,Older,1,50.22,6.00,0,9.56
+C04494,Control,Central,Older,2,103.78,12.00,1,19.95
+C04496,Free delivery,Harbour,Older,4,358.68,0.00,1,53.67
+C04497,Free delivery,Harbour,Older,1,123.43,0.00,0,21.86
+C04498,Control,Central,Older,0,0.00,0.00,0,0.0
+C04500,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04501,Control,Central,Older,0,0.00,0.00,0,0.0
+C04502,Control,Harbour,Older,4,177.78,24.00,0,32.44
+C04504,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04506,Free delivery,Outer,Older,1,42.72,0.00,0,1.68
+C04511,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04513,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04514,Control,Harbour,New (30 days or less),8,584.44,48.00,2,122.11
+C04515,Free delivery,Central,Older,4,198.73,0.00,1,13.68
+C04516,Control,Harbour,Older,3,139.14,18.00,1,25.78
+C04517,Control,Central,Older,0,0.00,0.00,0,0.0
+C04518,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04519,Control,Outer,Older,1,83.68,6.00,0,17.92
+C04521,Free delivery,Harbour,New (30 days or less),1,63.63,0.00,0,6.91
+C04522,Free delivery,Outer,Older,3,244.81,0.00,0,34.2
+C04525,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04526,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04528,Control,Harbour,Older,1,61.21,6.00,0,12.3
+C04529,Free delivery,Central,Older,2,171.92,0.00,0,24.98
+C04531,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04532,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04533,Control,Central,Older,0,0.00,0.00,0,0.0
+C04534,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04537,Control,Harbour,Older,2,128.30,12.00,0,26.08
+C04539,Free delivery,Outer,Older,4,295.75,0.00,1,37.94
+C04540,Control,Central,Older,0,0.00,0.00,0,0.0
+C04541,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04542,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04543,Control,Central,Older,1,34.69,6.00,0,5.67
+C04545,Free delivery,Harbour,Older,2,186.20,0.00,0,28.55
+C04547,Free delivery,Outer,Older,17,953.86,0.00,4,85.47
+C04549,Control,Harbour,New (30 days or less),1,54.51,6.00,1,10.63
+C04550,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04552,Control,Outer,Older,2,104.47,12.00,1,20.12
+C04553,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04554,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04556,Control,Central,Older,0,0.00,0.00,0,0.0
+C04559,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04560,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04562,Free delivery,Harbour,Older,2,98.98,0.00,1,6.75
+C04567,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04569,Free delivery,Central,Older,2,91.27,0.00,0,4.82
+C04572,Free delivery,Outer,Older,1,46.03,0.00,0,2.51
+C04573,Free delivery,Central,Older,3,206.30,0.00,0,24.58
+C04574,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04575,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04576,Control,Outer,Older,3,230.03,18.00,0,48.51
+C04577,Free delivery,Harbour,Older,12,687.57,0.00,1,63.89
+C04579,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04581,Control,Harbour,New (30 days or less),5,217.17,30.00,1,39.29
+C04582,Free delivery,Outer,Older,1,81.32,0.00,1,11.33
+C04584,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04585,Control,Harbour,Older,1,135.17,6.00,1,30.79
+C04586,Control,Central,Older,0,0.00,0.00,0,0.0
+C04587,Free delivery,Outer,New (30 days or less),2,102.14,0.00,1,7.54
+C04588,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04589,Control,Outer,New (30 days or less),1,204.71,6.00,0,48.18
+C04591,Control,Central,Older,0,0.00,0.00,0,0.0
+C04592,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04595,Free delivery,Central,Older,2,90.09,0.00,0,4.52
+C04596,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04597,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04599,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04600,Free delivery,Harbour,New (30 days or less),2,132.65,0.00,1,15.16
+C04601,Free delivery,Central,New (30 days or less),1,69.04,0.00,0,8.26
+C04602,Free delivery,Central,Older,2,178.41,0.00,0,26.6
+C04603,Control,Harbour,New (30 days or less),6,494.52,36.00,0,105.63
+C04604,Free delivery,Outer,Older,4,259.24,0.00,1,28.81
+C04605,Control,Central,Older,2,114.71,12.00,0,22.68
+C04607,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04609,Free delivery,Harbour,Older,1,85.86,0.00,0,12.47
+C04610,Control,Central,Older,0,0.00,0.00,0,0.0
+C04611,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04612,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04613,Free delivery,Outer,Older,1,44.12,0.00,1,2.03
+C04614,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04615,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04616,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04617,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04618,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04619,Control,Central,Older,5,399.98,30.00,0,85.0
+C04621,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04625,Control,Central,Older,5,356.65,30.00,0,74.16
+C04628,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04630,Free delivery,Central,Older,2,99.01,0.00,0,6.75
+C04631,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04632,Control,Harbour,Older,1,48.14,6.00,0,9.04
+C04634,Free delivery,Harbour,Older,4,259.30,0.00,1,28.83
+C04635,Control,Central,Older,0,0.00,0.00,0,0.0
+C04636,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04637,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04638,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04640,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04641,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04643,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04644,Control,Outer,Older,1,59.97,6.00,0,11.99
+C04645,Free delivery,Outer,New (30 days or less),9,484.32,0.00,5,40.08
+C04646,Control,Central,Older,4,320.17,24.00,1,68.04
+C04649,Control,Central,Older,0,0.00,0.00,0,0.0
+C04651,Free delivery,Outer,Older,1,55.26,0.00,0,4.81
+C04653,Control,Central,Older,0,0.00,0.00,0,0.0
+C04654,Control,Outer,Older,1,72.06,6.00,0,15.02
+C04655,Control,Harbour,New (30 days or less),2,141.60,12.00,0,29.4
+C04657,Control,Central,Older,0,0.00,0.00,0,0.0
+C04659,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04661,Control,Central,Older,0,0.00,0.00,0,0.0
+C04662,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04665,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04666,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04670,Control,Harbour,Older,1,85.01,6.00,0,18.25
+C04671,Control,Harbour,Older,1,69.56,6.00,0,14.39
+C04674,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04676,Free delivery,Outer,New (30 days or less),2,175.40,0.00,0,25.85
+C04677,Free delivery,Harbour,Older,1,62.28,0.00,0,6.57
+C04680,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04682,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04683,Free delivery,Central,Older,3,283.66,0.00,1,43.92
+C04684,Control,Central,Older,2,123.34,12.00,0,24.84
+C04686,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04687,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04688,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04689,Control,Central,Older,0,0.00,0.00,0,0.0
+C04690,Free delivery,Central,Older,2,114.31,0.00,0,10.58
+C04693,Control,Central,Older,0,0.00,0.00,0,0.0
+C04694,Control,Harbour,New (30 days or less),1,55.05,6.00,0,10.76
+C04695,Free delivery,Central,New (30 days or less),3,192.93,0.00,0,21.23
+C04696,Free delivery,Harbour,Older,1,69.92,0.00,0,8.48
+C04698,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04700,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04703,Free delivery,Central,Older,3,155.13,0.00,0,11.78
+C04705,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04707,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04708,Free delivery,Central,New (30 days or less),1,51.33,0.00,0,3.83
+C04709,Free delivery,Outer,Older,1,47.44,0.00,0,2.86
+C04710,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04711,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04712,Free delivery,Harbour,Older,2,108.10,0.00,0,9.02
+C04713,Free delivery,Harbour,Older,3,221.09,0.00,0,28.27
+C04714,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04715,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04719,Control,Central,Older,4,276.20,24.00,0,57.05
+C04727,Free delivery,Outer,New (30 days or less),3,198.34,0.00,0,22.59
+C04728,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04729,Free delivery,Central,Older,2,87.90,0.00,0,3.98
+C04730,Free delivery,Central,Older,1,122.32,0.00,0,21.58
+C04731,Free delivery,Central,New (30 days or less),3,213.22,0.00,0,26.31
+C04732,Free delivery,Central,Older,4,261.44,0.00,1,29.36
+C04735,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04736,Free delivery,Central,Older,1,31.87,0.00,1,-1.03
+C04737,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04738,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04739,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04741,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04742,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04743,Free delivery,Harbour,Older,1,51.16,0.00,0,3.79
+C04744,Free delivery,Central,New (30 days or less),10,782.47,0.00,1,105.62
+C04749,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04750,Free delivery,Harbour,Older,2,112.81,0.00,0,10.2
+C04751,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04752,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04755,Free delivery,Outer,Older,2,165.18,0.00,0,23.3
+C04757,Free delivery,Central,Older,4,297.37,0.00,1,38.34
+C04760,Control,Central,Older,1,174.53,6.00,0,40.63
+C04761,Control,Harbour,Older,4,348.60,24.00,0,75.15
+C04762,Control,Outer,Older,4,347.62,24.00,0,74.91
+C04765,Control,Outer,Older,1,141.76,6.00,1,32.44
+C04767,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04770,Control,Outer,New (30 days or less),1,24.01,6.00,0,3.0
+C04772,Control,Central,New (30 days or less),2,111.83,12.00,2,21.96
+C04773,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04774,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04775,Free delivery,Harbour,Older,4,228.03,0.00,0,21.01
+C04776,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04778,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04780,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04782,Control,Central,Older,0,0.00,0.00,0,0.0
+C04785,Free delivery,Central,Older,1,64.73,0.00,0,7.18
+C04786,Free delivery,Central,Older,3,235.36,0.00,0,31.84
+C04788,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04789,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04793,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04796,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04798,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04799,Control,Outer,New (30 days or less),2,142.94,12.00,1,29.74
+C04801,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04802,Control,Central,Older,0,0.00,0.00,0,0.0
+C04803,Control,Harbour,Older,2,144.69,12.00,0,30.17
+C04804,Free delivery,Outer,Older,1,110.98,0.00,0,18.75
+C04807,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04809,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04810,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04812,Free delivery,Central,Older,2,217.22,0.00,1,36.31
+C04813,Control,Central,New (30 days or less),4,224.96,24.00,0,44.24
+C04814,Free delivery,Outer,Older,5,439.54,0.00,0,64.89
+C04819,Free delivery,Harbour,Older,3,139.79,0.00,0,7.95
+C04822,Free delivery,Central,Older,1,49.77,0.00,0,3.44
+C04824,Free delivery,Harbour,Older,2,147.45,0.00,0,18.86
+C04826,Free delivery,Harbour,New (30 days or less),5,377.78,0.00,0,49.44
+C04828,Control,Central,Older,0,0.00,0.00,0,0.0
+C04830,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04831,Control,Central,New (30 days or less),4,422.93,24.00,0,93.73
+C04835,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04837,Control,Harbour,Older,1,80.68,6.00,0,17.17
+C04838,Control,Outer,Older,2,157.87,12.00,0,33.47
+C04846,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04847,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04848,Control,Outer,New (30 days or less),2,141.10,12.00,1,29.28
+C04850,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04851,Control,Central,Older,1,34.76,6.00,0,5.69
+C04852,Free delivery,Harbour,Older,4,261.43,0.00,0,29.36
+C04854,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04857,Free delivery,Central,Older,2,277.73,0.00,0,51.43
+C04858,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04859,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04861,Free delivery,Outer,Older,2,134.11,0.00,1,15.53
+C04863,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04864,Control,Central,Older,0,0.00,0.00,0,0.0
+C04865,Control,Harbour,Older,2,122.10,12.00,0,24.53
+C04870,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04871,Control,Outer,New (30 days or less),3,205.31,18.00,0,42.33
+C04872,Control,Outer,Older,1,53.44,6.00,0,10.36
+C04873,Control,Outer,Older,1,63.11,6.00,0,12.78
+C04874,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04876,Free delivery,Harbour,Older,2,246.05,0.00,0,43.51
+C04878,Free delivery,Central,New (30 days or less),3,148.43,0.00,1,10.11
+C04880,Free delivery,Harbour,Older,4,208.42,0.00,0,16.1
+C04883,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04884,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04886,Control,Outer,Older,1,87.39,6.00,0,18.85
+C04889,Free delivery,Central,New (30 days or less),3,229.16,0.00,1,30.29
+C04891,Control,Central,Older,0,0.00,0.00,0,0.0
+C04892,Free delivery,Harbour,Older,2,102.81,0.00,0,7.7
+C04893,Control,Central,Older,1,36.87,6.00,0,6.22
+C04894,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04895,Free delivery,Outer,Older,1,95.92,0.00,0,14.98
+C04896,Control,Harbour,Older,4,273.17,24.00,1,56.29
+C04897,Free delivery,Harbour,New (30 days or less),1,50.89,0.00,1,3.72
+C04898,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04900,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04904,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04905,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04907,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04908,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04912,Free delivery,Harbour,Older,1,35.03,0.00,0,-0.24
+C04913,Control,Outer,New (30 days or less),1,58.51,6.00,1,11.63
+C04914,Free delivery,Outer,Older,2,209.40,0.00,1,34.35
+C04916,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04917,Free delivery,Central,Older,1,49.13,0.00,0,3.28
+C04920,Control,Central,Older,0,0.00,0.00,0,0.0
+C04923,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04925,Control,Central,Older,2,199.51,12.00,0,43.88
+C04927,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04929,Free delivery,Outer,New (30 days or less),3,217.13,0.00,0,27.28
+C04930,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04931,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C04934,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04935,Control,Central,New (30 days or less),1,128.98,6.00,0,29.24
+C04937,Free delivery,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04938,Free delivery,Harbour,New (30 days or less),1,62.09,0.00,0,6.52
+C04939,Free delivery,Central,Older,4,282.78,0.00,0,34.69
+C04942,Control,Central,Older,0,0.00,0.00,0,0.0
+C04948,Free delivery,Harbour,Older,1,32.52,0.00,0,-0.87
+C04951,Control,Outer,Older,2,155.84,12.00,0,32.96
+C04952,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04953,Control,Outer,Older,3,223.02,18.00,2,46.76
+C04954,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04955,Free delivery,Harbour,Older,3,149.69,0.00,0,10.42
+C04956,Free delivery,Central,Older,3,257.59,0.00,1,37.4
+C04957,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04958,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04959,Free delivery,Outer,Older,3,180.11,0.00,1,18.03
+C04960,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04963,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C04965,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04966,Control,Outer,Older,0,0.00,0.00,0,0.0
+C04967,Control,Central,Older,1,23.27,6.00,0,2.82
+C04968,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04969,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04970,Free delivery,Harbour,Older,1,36.59,0.00,0,0.15
+C04972,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04973,Free delivery,Harbour,New (30 days or less),2,88.49,0.00,0,4.12
+C04974,Control,Outer,Older,1,47.49,6.00,0,8.87
+C04975,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04980,Free delivery,Outer,Older,2,128.14,0.00,1,14.03
+C04983,Control,Central,Older,0,0.00,0.00,0,0.0
+C04986,Control,Outer,Older,2,97.71,12.00,0,18.43
+C04987,Free delivery,Outer,Older,3,156.75,0.00,0,12.19
+C04988,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C04991,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C04993,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04995,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C04996,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C04998,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C04999,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C05000,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C05001,Control,Central,Older,0,0.00,0.00,0,0.0
+C05002,Control,Central,Older,4,248.98,24.00,1,50.25
+C05008,Free delivery,Outer,Older,1,91.14,0.00,1,13.79
+C05011,Control,Central,Older,2,133.92,12.00,0,27.48
+C05012,Free delivery,Central,New (30 days or less),1,66.29,0.00,0,7.57
+C05013,Control,Central,Older,0,0.00,0.00,0,0.0
+C05016,Free delivery,Central,Older,3,231.04,0.00,0,30.76
+C05019,Control,Outer,Older,0,0.00,0.00,0,0.0
+C05020,Control,Central,New (30 days or less),3,161.95,18.00,0,31.49
+C05024,Control,Outer,Older,1,97.30,6.00,1,21.33
+C05026,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C05027,Control,Central,New (30 days or less),3,181.52,18.00,1,36.38
+C05029,Control,Harbour,Older,1,47.70,6.00,0,8.93
+C05030,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C05031,Free delivery,Outer,Older,2,53.47,0.00,1,-4.63
+C05032,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C05033,Free delivery,Outer,Older,1,36.12,0.00,0,0.03
+C05035,Control,Harbour,Older,1,66.72,6.00,1,13.68
+C05038,Control,Harbour,Older,2,67.90,12.00,0,10.98
+C05039,Control,Harbour,Older,1,58.42,6.00,0,11.61
+C05042,Free delivery,Harbour,Older,5,372.00,0.00,0,48.0
+C05043,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C05045,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C05050,Control,Central,Older,0,0.00,0.00,0,0.0
+C05052,Control,Central,Older,2,105.30,12.00,1,20.33
+C05054,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C05056,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C05059,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C05060,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C05061,Control,Central,Older,0,0.00,0.00,0,0.0
+C05062,Control,Outer,Older,0,0.00,0.00,0,0.0
+C05063,Free delivery,Outer,Older,3,195.15,0.00,1,21.79
+C05064,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C05066,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C05068,Free delivery,Harbour,Older,1,74.16,0.00,0,9.54
+C05069,Control,Central,Older,0,0.00,0.00,0,0.0
+C05072,Free delivery,Harbour,Older,2,73.85,0.00,0,0.46
+C05074,Free delivery,Central,Older,1,69.56,0.00,0,8.39
+C05077,Control,Central,Older,3,314.09,18.00,0,69.52
+C05078,Free delivery,Outer,Older,4,234.98,0.00,1,22.74
+C05080,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C05083,Free delivery,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C05084,Control,Central,Older,1,39.04,6.00,0,6.76
+C05086,Control,Outer,New (30 days or less),3,254.32,18.00,1,54.58
+C05087,Free delivery,Central,Older,3,270.54,0.00,1,40.64
+C05088,Free delivery,Outer,Older,7,380.92,0.00,2,32.23
+C05089,Control,Outer,Older,3,197.48,18.00,0,40.37
+C05090,Free delivery,Harbour,New (30 days or less),1,52.66,0.00,0,4.16
+C05094,Free delivery,Harbour,Older,1,68.87,0.00,0,8.22
+C05095,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C05098,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C05099,Control,Central,Older,1,74.86,6.00,0,15.72
+C05101,Control,Outer,Older,7,384.78,42.00,3,75.19
+C05103,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C05105,Free delivery,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C05107,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C05110,Free delivery,Outer,Older,2,119.70,0.00,0,11.93
+C05113,Free delivery,Outer,Older,2,102.31,0.00,0,7.58
+C05117,Control,Outer,New (30 days or less),1,82.88,6.00,0,17.72
+C05118,Control,Central,Older,0,0.00,0.00,0,0.0
+C05120,Free delivery,Outer,New (30 days or less),1,99.06,0.00,0,15.77
+C05122,Control,Harbour,New (30 days or less),1,39.18,6.00,0,6.8
+C05123,Control,Central,New (30 days or less),0,0.00,0.00,0,0.0
+C05124,Free delivery,Harbour,Older,1,44.01,0.00,0,2.0
+C05125,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C05127,Control,Central,Older,0,0.00,0.00,0,0.0
+C05128,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C05129,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C05130,Control,Outer,Older,1,81.52,6.00,0,17.38
+C05131,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C05132,Free delivery,Harbour,Older,2,112.56,0.00,0,10.14
+C05133,Free delivery,Central,Older,3,305.36,0.00,1,49.34
+C05134,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C05135,Free delivery,Outer,Older,4,272.99,0.00,2,32.25
+C05136,Control,Harbour,Older,3,282.29,18.00,0,61.57
+C05137,Control,Central,Older,0,0.00,0.00,0,0.0
+C05139,Free delivery,Harbour,Older,2,131.32,0.00,0,14.83
+C05140,Control,Outer,Older,0,0.00,0.00,0,0.0
+C05141,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C05142,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C05144,Free delivery,Outer,Older,1,35.73,0.00,0,-0.07
+C05146,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C05149,Control,Harbour,Older,1,56.12,6.00,1,11.03
+C05150,Control,Central,Older,0,0.00,0.00,0,0.0
+C05151,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C05152,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C05159,Control,Central,Older,0,0.00,0.00,0,0.0
+C05161,Control,Outer,Older,0,0.00,0.00,0,0.0
+C05163,Control,Harbour,New (30 days or less),2,147.86,12.00,0,30.97
+C05164,Free delivery,Outer,Older,5,357.73,0.00,0,44.43
+C05167,Free delivery,Central,Older,1,51.61,0.00,0,3.9
+C05168,Free delivery,Central,Older,1,66.71,0.00,0,7.68
+C05169,Free delivery,Central,Older,0,0.00,0.00,0,0.0
+C05170,Control,Outer,New (30 days or less),0,0.00,0.00,0,0.0
+C05172,Control,Harbour,New (30 days or less),0,0.00,0.00,0,0.0
+C05173,Free delivery,Outer,Older,1,106.87,0.00,1,17.72
+C05174,Control,Outer,Older,0,0.00,0.00,0,0.0
+C05177,Control,Central,Older,0,0.00,0.00,0,0.0
+C05178,Free delivery,Harbour,Older,2,143.83,0.00,0,17.96
+C05179,Free delivery,Central,Older,3,246.63,0.00,0,34.66
+C05181,Control,Central,Older,0,0.00,0.00,0,0.0
+C05182,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C05183,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C05186,Control,Harbour,Older,1,60.78,6.00,0,12.2
+C05187,Control,Central,Older,5,420.25,30.00,0,90.06
+C05188,Free delivery,Outer,Older,2,126.61,0.00,0,13.65
+C05190,Free delivery,Outer,Older,0,0.00,0.00,0,0.0
+C05191,Free delivery,Harbour,Older,0,0.00,0.00,0,0.0
+C05193,Control,Harbour,Older,0,0.00,0.00,0,0.0
+C05194,Free delivery,Central,Older,1,68.42,0.00,0,8.11
+C05195,Free delivery,Central,New (30 days or less),3,131.75,0.00,0,5.94

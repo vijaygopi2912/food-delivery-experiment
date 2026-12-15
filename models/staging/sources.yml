@@ -1,0 +1,15 @@
+version: 2
+sources:
+  - name: raw
+    description: SIMULATED files for Lantern Eats, an invented company. Written by the scripts in src/.
+    meta:
+      external_location: "read_csv('data/raw/{name}.csv')"
+    tables:
+      - name: customers
+      - name: vendors
+      - name: orders
+      - name: experiment_assignments
+      - name: experiment_orders
+      - name: assumptions
+        meta:
+          external_location: "read_csv('data/assumptions.csv')"

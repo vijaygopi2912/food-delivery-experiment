@@ -88,5 +88,5 @@ def write_workbook(result, a):
 
     ws.column_dimensions["A"].width = 46
     for column in "BCDEFG":
-        ws.column_dimensions[column].width = 17
+        ws.column_dimensions[column].width = 20
     book.save(ROOT / "outputs" / "break_even_what_if.xlsx")

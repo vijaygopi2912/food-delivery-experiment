@@ -1,0 +1,14 @@
+name: food_delivery
+version: "1.0"
+profile: food_delivery
+macro-paths: ["macros"]
+vars:
+  last_history_date: "2025-06-30"   # last day covered by the order history
+  late_after_minutes: 10            # late means more than this many minutes after the promised time
+models:
+  food_delivery:
+    staging: {+materialized: view}
+    core: {+materialized: table}
+    marts:
+      +materialized: external       # writes each mart straight to a CSV for Power BI
+      +format: csv

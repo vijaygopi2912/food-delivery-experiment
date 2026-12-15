@@ -1,0 +1,6 @@
+factor,difference,low,high,p_value
+First order was late,-0.0532,-0.0938,-0.0126,0.0102
+First order used a voucher,-0.0284,-0.0595,0.0027,0.0733
+Lives in the Outer zone,-0.05,-0.0825,-0.0175,0.0025
+First order was at a weekend,0.0054,-0.0274,0.0381,0.7486
+First basket AED 10 bigger,0.0044,-0.0001,0.0089,0.0573

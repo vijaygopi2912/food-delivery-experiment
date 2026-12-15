@@ -1,0 +1,11 @@
+measure,value
+"Orders per customer in 28 days, before the test",1.017
+Standard deviation of orders per customer,1.619
+Smallest uplift to detect,0.2
+Customers needed per group,995.0
+Customers available per group,1507.0
+Smallest uplift detectable with those available,0.162
+Average basket before the test (AED),68.38
+Expected profit per order with the fee (AED),14.09
+Expected profit per order with free delivery (AED),8.09
+Uplift in orders needed to break even,0.741

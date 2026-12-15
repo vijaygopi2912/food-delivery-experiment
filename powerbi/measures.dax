@@ -1,0 +1,51 @@
+// Create one measure at a time: Home > New measure, then paste one block.
+// All data is simulated. Lantern Eats is an invented company.
+
+// ---------- Page 1: repeat orders ----------
+
+New Customers = COUNTROWS ( mart_new_customers )
+
+// Blank means "not watched for 30 days yet". AVERAGE skips blanks, so the rate stays fair.
+Repeat Rate 30 Days = AVERAGE ( mart_new_customers[repeated_within_30_days] )
+
+Customers Watched 30 Days = COUNT ( mart_new_customers[repeated_within_30_days] )
+
+// Regular: 3 or more orders from day 15 to day 74. Blank if watched for fewer than 74 days.
+Regular Rate = AVERAGE ( mart_new_customers[became_regular] )
+
+Delivered Orders = SUM ( mart_weekly_orders[delivered_orders] )
+
+Late Share = DIVIDE ( SUM ( mart_weekly_orders[late_orders] ), [Delivered Orders] )
+
+// ---------- Page 2: free delivery experiment ----------
+
+Customers in Test = COUNTROWS ( mart_experiment_customers )
+
+Orders per Customer = DIVIDE ( SUM ( mart_experiment_customers[orders] ), [Customers in Test] )
+
+Profit per Customer = DIVIDE ( SUM ( mart_experiment_customers[profit_aed] ), [Customers in Test] )
+
+Average Basket =
+DIVIDE ( SUM ( mart_experiment_customers[basket_aed] ), SUM ( mart_experiment_customers[orders] ) )
+
+Orders Change % =
+VAR Paid = CALCULATE ( [Orders per Customer], mart_experiment_customers[experiment_group] = "Control" )
+VAR Free = CALCULATE ( [Orders per Customer], mart_experiment_customers[experiment_group] = "Free delivery" )
+RETURN DIVIDE ( Free - Paid, Paid )
+
+Profit Change per Customer =
+CALCULATE ( [Profit per Customer], mart_experiment_customers[experiment_group] = "Free delivery" )
+    - CALCULATE ( [Profit per Customer], mart_experiment_customers[experiment_group] = "Control" )
+
+Orders Rise Needed % =
+VAR PaidOrder =
+    CALCULATE (
+        DIVIDE ( SUM ( mart_experiment_customers[profit_aed] ), SUM ( mart_experiment_customers[orders] ) ),
+        mart_experiment_customers[experiment_group] = "Control"
+    )
+VAR FreeOrder =
+    CALCULATE (
+        DIVIDE ( SUM ( mart_experiment_customers[profit_aed] ), SUM ( mart_experiment_customers[orders] ) ),
+        mart_experiment_customers[experiment_group] = "Free delivery"
+    )
+RETURN DIVIDE ( PaidOrder, FreeOrder ) - 1

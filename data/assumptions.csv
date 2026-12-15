@@ -1,0 +1,25 @@
+name,value,unit,used_for,meaning
+customers,5200,customers,orders,New customers who place a first order between 1 January and 30 June 2025
+vendors,120,restaurants,orders,Restaurants on the app
+outer_zone_share,0.30,share,orders,Customers who live in the Outer zone
+voucher_share,0.35,share,orders,First orders placed with a welcome voucher
+late_share_inner,0.12,share,orders,Chance that an order arrives late in the Central and Harbour zones
+late_share_outer,0.25,share,orders,Chance that an order arrives late in the Outer zone
+cancel_share,0.03,share,orders,Chance that an order after the first is cancelled
+return_log_odds,0.85,log-odds,orders,Starting chance of ever returning (0.85 is about 70%)
+late_effect,-0.50,log-odds,orders,Planted: a late first order lowers the chance of returning
+voucher_effect,-0.35,log-odds,orders,Planted: voucher customers are less likely to return
+outer_effect,-0.25,log-odds,orders,Planted: Outer zone customers are less likely to return
+weekend_effect,0,log-odds,orders,Planted: a weekend first order makes no difference
+basket_effect,0,log-odds,orders,Planted: first basket size makes no difference
+orders_per_day,0.085,orders,orders,Average order rate of a returning customer (about one every 12 days)
+rate_shape,1.5,number,orders,How much the order rate varies between customers (lower means more varied)
+quit_share,0.08,share,orders,Chance that a returning customer stops after each order
+basket_median,62,AED,both,Typical basket before the delivery fee
+basket_spread,0.45,log scale,both,How much baskets vary
+margin_rate,0.25,share of basket,experiment,Money kept from each basket after paying the restaurant and card fees
+delivery_fee,6,AED,both,Fee that a customer normally pays per order
+courier_cost,9,AED,experiment,Cost of delivering one order
+experiment_days,28,days,experiment,Length of the test (1 to 28 July 2025)
+uplift_effect,0.20,share,experiment,Planted: free delivery raises the order rate by 20% in every segment
+basket_change,-0.03,share,experiment,Planted: baskets are 3% smaller when delivery is free

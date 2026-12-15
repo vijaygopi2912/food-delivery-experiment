@@ -1,0 +1,6 @@
+metric,control,free_delivery,change,low,high
+Orders per customer,0.9656,1.2127,0.2471,0.1206,0.3734
+"Orders per customer, % change",0.9656,1.2127,0.2559,0.1202,0.4113
+Profit per customer (AED),13.9968,9.0612,-4.9356,-6.4679,-3.4516
+"Average basket, % change",69.9828,65.8879,-0.0585,-0.088,-0.028
+Late share of orders,0.1601,0.1512,-0.009,-0.0349,0.0164

@@ -1,0 +1,183 @@
+first_delivery,day,share_reordered
+On time,0,0.0
+On time,1,0.0698
+On time,2,0.1099
+On time,3,0.1451
+On time,4,0.1722
+On time,5,0.2049
+On time,6,0.2316
+On time,7,0.2605
+On time,8,0.2837
+On time,9,0.3004
+On time,10,0.3169
+On time,11,0.3319
+On time,12,0.3434
+On time,13,0.3582
+On time,14,0.3701
+On time,15,0.3794
+On time,16,0.3897
+On time,17,0.4025
+On time,18,0.4129
+On time,19,0.4234
+On time,20,0.4319
+On time,21,0.4387
+On time,22,0.4452
+On time,23,0.4539
+On time,24,0.4576
+On time,25,0.4656
+On time,26,0.4715
+On time,27,0.4758
+On time,28,0.4793
+On time,29,0.4817
+On time,30,0.4872
+On time,31,0.49
+On time,32,0.495
+On time,33,0.4989
+On time,34,0.5045
+On time,35,0.5077
+On time,36,0.5122
+On time,37,0.5148
+On time,38,0.518
+On time,39,0.5221
+On time,40,0.5254
+On time,41,0.5274
+On time,42,0.5313
+On time,43,0.534
+On time,44,0.5362
+On time,45,0.5399
+On time,46,0.5433
+On time,47,0.5451
+On time,48,0.5473
+On time,49,0.5486
+On time,50,0.5496
+On time,51,0.5525
+On time,52,0.5528
+On time,53,0.5541
+On time,54,0.5561
+On time,55,0.5568
+On time,56,0.5588
+On time,57,0.5591
+On time,58,0.5601
+On time,59,0.5622
+On time,60,0.5632
+On time,61,0.565
+On time,62,0.5667
+On time,63,0.5678
+On time,64,0.5692
+On time,65,0.5707
+On time,66,0.5714
+On time,67,0.5736
+On time,68,0.5743
+On time,69,0.5751
+On time,70,0.5758
+On time,71,0.5762
+On time,72,0.5762
+On time,73,0.577
+On time,74,0.5782
+On time,75,0.5797
+On time,76,0.5809
+On time,77,0.5834
+On time,78,0.585
+On time,79,0.5858
+On time,80,0.5858
+On time,81,0.5862
+On time,82,0.5862
+On time,83,0.5871
+On time,84,0.5875
+On time,85,0.5888
+On time,86,0.5893
+On time,87,0.5893
+On time,88,0.5897
+On time,89,0.5897
+On time,90,0.5897
+Late,0,0.0
+Late,1,0.0685
+Late,2,0.1129
+Late,3,0.1306
+Late,4,0.1542
+Late,5,0.1767
+Late,6,0.1994
+Late,7,0.2271
+Late,8,0.2465
+Late,9,0.2636
+Late,10,0.2796
+Late,11,0.2956
+Late,12,0.3067
+Late,13,0.313
+Late,14,0.3218
+Late,15,0.3269
+Late,16,0.3346
+Late,17,0.3412
+Late,18,0.353
+Late,19,0.357
+Late,20,0.3676
+Late,21,0.3716
+Late,22,0.3743
+Late,23,0.3824
+Late,24,0.3851
+Late,25,0.3892
+Late,26,0.3948
+Late,27,0.3962
+Late,28,0.399
+Late,29,0.4103
+Late,30,0.4132
+Late,31,0.419
+Late,32,0.419
+Late,33,0.4204
+Late,34,0.4234
+Late,35,0.4234
+Late,36,0.4294
+Late,37,0.4324
+Late,38,0.4324
+Late,39,0.434
+Late,40,0.4355
+Late,41,0.4386
+Late,42,0.4417
+Late,43,0.4449
+Late,44,0.4464
+Late,45,0.4464
+Late,46,0.448
+Late,47,0.4512
+Late,48,0.4529
+Late,49,0.4562
+Late,50,0.4562
+Late,51,0.4562
+Late,52,0.4578
+Late,53,0.4595
+Late,54,0.4612
+Late,55,0.4612
+Late,56,0.4629
+Late,57,0.4663
+Late,58,0.4663
+Late,59,0.4663
+Late,60,0.4663
+Late,61,0.4663
+Late,62,0.4663
+Late,63,0.4663
+Late,64,0.4663
+Late,65,0.4663
+Late,66,0.47
+Late,67,0.47
+Late,68,0.472
+Late,69,0.472
+Late,70,0.474
+Late,71,0.474
+Late,72,0.478
+Late,73,0.4801
+Late,74,0.4821
+Late,75,0.4842
+Late,76,0.4863
+Late,77,0.4863
+Late,78,0.4863
+Late,79,0.4863
+Late,80,0.4884
+Late,81,0.4884
+Late,82,0.4884
+Late,83,0.4884
+Late,84,0.4884
+Late,85,0.4884
+Late,86,0.4884
+Late,87,0.4884
+Late,88,0.4907
+Late,89,0.493
+Late,90,0.493

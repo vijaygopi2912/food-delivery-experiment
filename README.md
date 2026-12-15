@@ -16,7 +16,15 @@
 | One page for a manager | [Business summary](docs/business-summary.md) |
 | The plan fixed before the results | [Experiment plan](docs/experiment-plan.md) |
 | The break-even calculator | [Excel workbook](outputs/break_even_what_if.xlsx) |
-| How to build the dashboard | [Power BI guide](powerbi/dashboard-guide.md) |
+| How to rebuild the dashboard | [Power BI guide](powerbi/dashboard-guide.md) |
+
+## Dashboard
+
+Two pages in Power BI: [powerbi/food-delivery.pbix](powerbi/food-delivery.pbix). All data is simulated.
+
+![Dashboard page 1: what brings customers back](docs/images/powerbi_page1.png)
+
+![Dashboard page 2: does free delivery pay](docs/images/powerbi_page2.png)
 
 ## Method
 
@@ -57,7 +65,7 @@ python src/analyse_experiment.py
 | `models/`, `tests/` | dbt tables and checks |
 | `src/` | Simulation, analysis and charts |
 | `outputs/` | Results, the Excel workbook and the Power BI files |
-| `docs/`, `powerbi/` | Guides, DAX measures and charts |
+| `docs/`, `powerbi/` | Guides, the Power BI dashboard, DAX measures and charts |
 
 ## Limits
 

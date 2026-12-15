@@ -1,6 +1,6 @@
 # Build the Power BI dashboard
 
-This guide builds two pages from the files in `outputs/powerbi/`. The dashboard has **not** been built yet, and the measures have not been run in Power BI. Use the check numbers below to confirm yours.
+The finished dashboard is [food-delivery.pbix](food-delivery.pbix). To refresh it on another computer, choose **Transform data > Edit parameters** and set `DataFolder` to your own copy of `outputs`. The steps below rebuild it by hand. Use the check numbers to confirm yours.
 
 ## 1. Load the data
 
@@ -65,4 +65,4 @@ flowchart TB
 
 ## 5. Finish
 
-Add alt text to each visual (**Format > General > Alt text**), save as `food-delivery.pbix`, and take your own screenshots for the README.
+Add alt text to each visual (**Format > General > Alt text**), save as `food-delivery.pbix`.
